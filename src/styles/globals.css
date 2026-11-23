@@ -1,0 +1,399 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Jost:wght@300;400;500&display=swap');
+
+@import "./reposition-overrides.css";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Keep the Commerce storefront wrapper transparent so page backgrounds show through */
+.commerce-storefront {
+  background-color: transparent;
+}
+
+/* ── Cart button — match header nav aesthetic ── */
+/* Scoped wrapper for reliable override */
+.borme-cart-btn button,
+.borme-cart-btn [role="button"] {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  padding: 4px !important;
+  border-radius: 0 !important;
+  color: hsl(var(--foreground) / 0.6) !important;
+  transition: color 0.3s ease !important;
+  min-width: 0 !important;
+  height: auto !important;
+  line-height: 1 !important;
+  font-family: var(--font-sans) !important;
+  font-size: 10px !important;
+  letter-spacing: 0.3em !important;
+  text-transform: uppercase !important;
+  font-weight: 400 !important;
+}
+.borme-cart-btn button:hover,
+.borme-cart-btn [role="button"]:hover {
+  background: transparent !important;
+  color: hsl(var(--foreground)) !important;
+}
+/* Cart in light mode (over hero image/video) */
+.borme-cart-btn--light button,
+.borme-cart-btn--light [role="button"] {
+  color: rgba(255,255,255,0.7) !important;
+}
+.borme-cart-btn--light button:hover,
+.borme-cart-btn--light [role="button"]:hover {
+  color: rgba(255,255,255,1) !important;
+}
+.borme-cart-btn--light svg {
+  color: inherit !important;
+}
+.borme-cart-btn svg {
+  width: 18px !important;
+  height: 18px !important;
+  stroke-width: 1.25 !important;
+}
+/* Strip Commerce default button styles from the cart trigger */
+[data-testid="cart-button"],
+.gd-cart-button,
+button[aria-label*="cart" i],
+button[aria-label*="Cart" i] {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+  border-radius: 0 !important;
+  color: hsl(var(--foreground) / 0.6) !important;
+  font-family: var(--font-sans) !important;
+  font-size: 10px !important;
+  letter-spacing: 0.3em !important;
+  text-transform: uppercase !important;
+  font-weight: 400 !important;
+  transition: color 0.3s ease !important;
+  min-width: 0 !important;
+  height: auto !important;
+}
+
+[data-testid="cart-button"]:hover,
+.gd-cart-button:hover,
+button[aria-label*="cart" i]:hover,
+button[aria-label*="Cart" i]:hover {
+  background: transparent !important;
+  color: hsl(var(--foreground)) !important;
+}
+
+/* Cart icon — keep it small and consistent with nav */
+[data-testid="cart-button"] svg,
+.gd-cart-button svg,
+button[aria-label*="cart" i] svg,
+button[aria-label*="Cart" i] svg {
+  width: 18px !important;
+  height: 18px !important;
+  stroke-width: 1.25 !important;
+  color: inherit !important;
+}
+
+/* Cart count badge — minimal dot style */
+[data-testid="cart-button"] [data-testid="cart-count"],
+[data-testid="cart-button"] .cart-count,
+.gd-cart-button .cart-count {
+  background-color: hsl(var(--foreground)) !important;
+  color: hsl(var(--background)) !important;
+  font-size: 9px !important;
+  min-width: 14px !important;
+  height: 14px !important;
+  border-radius: 50% !important;
+  font-family: var(--font-sans) !important;
+  font-weight: 400 !important;
+  letter-spacing: 0 !important;
+}
+
+@layer base {
+  :root {
+    /* Core Colors */
+    --background: 40 26% 93%;
+    --foreground: 0 0% 4%;
+    --card: 40 26% 93%;
+    --card-foreground: 0 0% 4%;
+    --popover: 40 26% 93%;
+    --popover-foreground: 0 0% 4%;
+    --primary: 131 7% 45%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 161 50% 45%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 0 0% 85%;
+    --muted-foreground: 40 26% 38%;
+    --accent: 311 60% 45%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --success: 160 84% 39%;
+    --success-foreground: 0 0% 100%;
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 100%;
+    --info: 217 91% 60%;
+    --info-foreground: 0 0% 100%;
+    --border: 39 21% 78%;
+    --input: 39 21% 78%;
+    --ring: 131 7% 45%;
+
+    /* Extended Colors */
+    --chart-1: 132 8% 75%;
+    --chart-2: 132 7% 60%;
+    --chart-3: 131 7% 45%;
+    --chart-4: 131 7% 30%;
+    --chart-5: 130 8% 15%;
+
+    /* Sidebar Colors */
+    --sidebar: 0 0% 85%;
+    --sidebar-foreground: 0 0% 4%;
+    --sidebar-primary: 131 7% 45%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 311 60% 45%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 39 21% 78%;
+    --sidebar-ring: 131 7% 45%;
+
+    /* Typography */
+    --font-sans: "Jost", -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-heading: "Cormorant Garamond", Georgia, serif;
+    --font-serif: ui-serif, Georgia, "Times New Roman", serif;
+    --font-mono: ui-monospace, "SF Mono", Monaco, "Cascadia Code", "Roboto Mono", Consolas, "Courier New", monospace;
+
+    /* Border Radius */
+    --radius: 0.5rem;
+    /* Button radius: the kit's radiusButton is written here at install time;
+       the default matches shadcn `rounded-md` (calc(var(--radius) - 2px)) so a
+       kit without a button radius renders unchanged. Consumed by the Button
+       `cva` via `rounded-[var(--radius-button)]` (AIROBUILD-3249). */
+    --radius-button: calc(var(--radius) - 2px);
+
+    /* Spacing scale — every spacing utility takes these rungs: p-base, py-xxl,
+       mb-lg, gap-base, mt-xs. Retune the site's rhythm from here. */
+    --space-xs: 0.5rem;
+    --space-sm: 1rem;
+    --space-base: 1.5rem;
+    --space-lg: 2.5rem;
+    --space-xl: 4rem;
+    --space-xxl: 6rem;
+    --space-xxxl: 9rem;
+
+    /* Content container width (max-w-content) */
+    --width-content: 72rem;
+
+    /* Shadows */
+    --shadow-2xs: 0 1px 3px 0px hsl(0 0% 0% / 0.05);
+    --shadow-xs: 0 1px 3px 0px hsl(0 0% 0% / 0.05);
+    --shadow-sm: 0 1px 3px 0px hsl(0 0% 0% / 0.10), 0 1px 2px -1px hsl(0 0% 0% / 0.10);
+    --shadow: 0 1px 3px 0px hsl(0 0% 0% / 0.10), 0 1px 2px -1px hsl(0 0% 0% / 0.10);
+    --shadow-md: 0 1px 3px 0px hsl(0 0% 0% / 0.10), 0 2px 4px -1px hsl(0 0% 0% / 0.10);
+    --shadow-lg: 0 1px 3px 0px hsl(0 0% 0% / 0.10), 0 4px 6px -1px hsl(0 0% 0% / 0.10);
+    --shadow-xl: 0 1px 3px 0px hsl(0 0% 0% / 0.10), 0 8px 10px -1px hsl(0 0% 0% / 0.10);
+    --shadow-2xl: 0 1px 3px 0px hsl(0 0% 0% / 0.25);
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+    font-family: var(--font-sans);
+    font-size: 15px;
+    line-height: 1.75;
+    letter-spacing: 0.01em;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+  }
+}
+
+/* ── Type system — 3 levels, nothing else ── */
+@layer components {
+
+  /*
+   * LEVEL 1 — HEADING (Cormorant Garamond)
+   * All h1–h6 inherit this automatically via the base rule above.
+   * Use .heading on any non-heading element that needs the serif.
+   * One weight (300), one tracking (0.02em), one line-height (1.05).
+   */
+  h1, h2, h3, h4, h5, h6, .heading {
+    font-family: var(--font-heading);
+    font-weight: 300;
+    line-height: 1.05;
+    letter-spacing: 0.02em;
+  }
+
+  /*
+   * LEVEL 2 — BODY (Jost)
+   * Body tag already sets this. Use .body on elements that need explicit reset.
+   * One weight (300), one size (15px), one line-height (1.8).
+   */
+  body, .body {
+    font-family: var(--font-sans);
+    font-weight: 300;
+    font-size: 15px;
+    line-height: 1.8;
+    letter-spacing: 0.01em;
+  }
+
+  /*
+   * LEVEL 3 — LABEL (Jost, uppercase, tracked)
+   * For eyebrows, nav items, captions, tags.
+   * One size (10px), one tracking (0.3em). No exceptions.
+   */
+  .label {
+    font-family: var(--font-sans);
+    font-weight: 400;
+    font-size: 10px;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: hsl(var(--muted-foreground));
+  }
+
+  /* Keep .label-eyebrow as alias for backward compat */
+  .label-eyebrow {
+    font-family: var(--font-sans);
+    font-weight: 400;
+    font-size: 10px;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: hsl(var(--muted-foreground));
+  }
+}
+
+/* Shared long-form type scale (RUBICON-554). Single source of truth for
+   page titles and rich markdown content; anchored to the site heading range so
+   blog posts match the rest of the customer's site. */
+@layer components {
+  .page-title {
+    font-size: clamp(1.875rem, 2vw + 1rem, 2.25rem);
+    font-weight: 700;
+    line-height: 1.15;
+    letter-spacing: normal;
+    color: hsl(var(--foreground));
+  }
+
+  .rich-text {
+    color: hsl(var(--muted-foreground));
+    font-size: 1rem;
+    line-height: 1.75;
+  }
+  /* Defensive: a stray body H1 renders one step below .page-title and is
+     visually distinct from the real page title above it. */
+  .rich-text h1 {
+    font-size: clamp(1.5rem, 1.5vw + 1rem, 1.875rem);
+    font-weight: 700;
+    line-height: 1.3;
+    color: hsl(var(--foreground));
+    margin-top: 2.5rem;
+    margin-bottom: 1rem;
+  }
+  .rich-text h2 {
+    font-size: clamp(1.5rem, 1.5vw + 1rem, 1.875rem);
+    font-weight: 700;
+    line-height: 1.3;
+    color: hsl(var(--foreground));
+    margin-top: 2.5rem;
+    margin-bottom: 1rem;
+  }
+  .rich-text h3 {
+    font-size: clamp(1.25rem, 1vw + 0.9rem, 1.5rem);
+    font-weight: 700;
+    color: hsl(var(--foreground));
+    margin-top: 2rem;
+    margin-bottom: 0.75rem;
+  }
+  .rich-text h4 {
+    font-size: 1.125rem;
+    font-weight: 600;
+    color: hsl(var(--foreground));
+    margin-top: 1.5rem;
+    margin-bottom: 0.5rem;
+  }
+  .rich-text p {
+    margin-bottom: 1.25rem;
+  }
+  .rich-text a {
+    color: hsl(var(--primary));
+    text-decoration: underline;
+  }
+  .rich-text ul,
+  .rich-text ol {
+    margin: 1.25rem 0;
+    padding-left: 1.5rem;
+  }
+  .rich-text ul { list-style: disc; }
+  .rich-text ol { list-style: decimal; }
+  .rich-text li { margin-bottom: 0.5rem; }
+  .rich-text blockquote {
+    border-left: 3px solid hsl(var(--primary));
+    padding-left: 1rem;
+    font-style: italic;
+    margin: 1.5rem 0;
+    color: hsl(var(--foreground));
+  }
+  .rich-text code {
+    font-family: var(--font-mono);
+    font-size: 0.9em;
+    background: hsl(var(--muted));
+    padding: 0.15rem 0.35rem;
+    border-radius: 0.25rem;
+  }
+  .rich-text pre {
+    background: hsl(var(--muted));
+    padding: 1rem;
+    border-radius: 0.5rem;
+    overflow-x: auto;
+    margin: 1.5rem 0;
+  }
+  .rich-text pre code {
+    background: transparent;
+    padding: 0;
+  }
+  .rich-text img {
+    border-radius: 0.5rem;
+    margin: 1.5rem 0;
+    max-width: 100%;
+    height: auto;
+  }
+  .rich-text table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.5rem 0;
+  }
+  .rich-text th,
+  .rich-text td {
+    border: 1px solid hsl(var(--border));
+    padding: 0.5rem 0.75rem;
+    text-align: left;
+  }
+}
+
+/* Custom utility classes */
+@layer utilities {
+  .animate-in {
+    animation-duration: 0.2s;
+    animation-fill-mode: both;
+  }
+
+  .fade-in {
+    animation-name: fadeIn;
+  }
+
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+}
+
+/* Unless told otherwise, keep it for smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}

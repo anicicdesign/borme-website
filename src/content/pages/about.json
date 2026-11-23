@@ -1,0 +1,54 @@
+{
+  "hero": {
+    "eyebrow": "Our story",
+    "heading": "Objects made to outlast the moment",
+    "subheading": "Borme Studio was founded on a simple belief: the things we surround ourselves with should be worth keeping."
+  },
+  "story": {
+    "heading": "How it began",
+    "body": [
+      {
+        "id": "s1",
+        "text": "Borme Studio grew out of a frustration with the disposable — furniture that warped after a season, ceramics that chipped at the glaze, textiles that pilled before winter was over. We wanted objects that aged well, that told a story through use rather than despite it."
+      },
+      {
+        "id": "s2",
+        "text": "We started small: a linen throw sourced from a family mill in Lithuania, a ceramic vessel from a studio in the south of France. Each piece was chosen because someone had made it with care, and because we believed it deserved a longer life than the market usually allows."
+      }
+    ]
+  },
+  "values": [
+    {
+      "id": "v1",
+      "title": "Craft over convenience",
+      "body": "We work with makers who take their time. Production is slow by design — not as a marketing position, but because the things we love cannot be rushed."
+    },
+    {
+      "id": "v2",
+      "title": "Material honesty",
+      "body": "Linen is linen. Oak is oak. We don't finish surfaces to hide their nature. Grain, texture, and patina are features, not flaws."
+    },
+    {
+      "id": "v3",
+      "title": "Considered curation",
+      "body": "We add to the collection rarely and deliberately. Every object earns its place by being genuinely useful, genuinely beautiful, or — ideally — both."
+    }
+  ],
+  "philosophy": {
+    "heading": "The Scandinavian thread",
+    "body": [
+      {
+        "id": "p1",
+        "text": "There is a word in Swedish — lagom — that resists direct translation. It means something like 'just the right amount'. Not too much, not too little. It is the principle behind every decision we make."
+      },
+      {
+        "id": "p2",
+        "text": "We are not a Scandinavian brand in the geographic sense. But we are drawn to the same instinct: that restraint is not deprivation, that a room with fewer things can feel more generous, and that beauty is most legible when it is not competing for attention."
+      }
+    ]
+  },
+  "cta": {
+    "text": "Explore the collection",
+    "link": "/shop"
+  }
+}

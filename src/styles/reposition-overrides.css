@@ -1,0 +1,17 @@
+/* Auto-generated reposition overrides — do not edit manually */
+
+img[src$="/airo-assets/images/pages/interiors/gallery-5?_v=1795125051034"] {
+  object-fit: cover !important;
+  object-position: 50% 100% !important;
+  transform: scale(1.00006) !important;
+  transform-origin: 50% 100% !important;
+}
+
+:has(> img[src$="/airo-assets/images/pages/interiors/gallery-5?_v=1795125051034"]) {
+  overflow: hidden;
+}
+
+img[src$="/airo-assets/images/pages/interiors/gallery-6?_v=1795125054233"] {
+  object-fit: cover !important;
+  object-position: 50% 85% !important;
+}

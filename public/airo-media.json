@@ -1,0 +1,318 @@
+{
+  "pages/home/brand-statement": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2273674738",
+    "requestedSize": {
+      "width": 1600,
+      "height": 700,
+      "fit": "cover"
+    }
+  },
+  "products/oak-tray": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2163359369",
+    "requestedSize": {
+      "width": 800,
+      "height": 600,
+      "fit": "cover"
+    }
+  },
+  "pages/home/hero": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-home-hero-aff26ed9.jpg"
+  },
+  "products/linen-throw": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1351266791",
+    "requestedSize": {
+      "width": 600,
+      "height": 800,
+      "fit": "cover"
+    }
+  },
+  "products/woven-basket": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2293247414",
+    "requestedSize": {
+      "width": 600,
+      "height": 800,
+      "fit": "cover"
+    }
+  },
+  "products/ceramic-vessel": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2238757670",
+    "requestedSize": {
+      "width": 600,
+      "height": 800,
+      "fit": "cover"
+    }
+  },
+  "logo/horizontal": {
+    "mediaType": "logo",
+    "currentUrl": "/airo-assets/uploads/logo-horizontal-c4bfb418.png",
+    "lightSurfaceUrl": "/airo-assets/uploads/logo-horizontal-c4bfb418.png",
+    "naturalOrientation": "horizontal"
+  },
+  "logo/favicon": {
+    "mediaType": "logo",
+    "currentUrl": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/0d93ed04-7b62-4c56-8c78-1f42d98cb6be/session/4b444c55-7053-4c9e-86ed-1c32c601a8af/favicon-transparent-721e92bb-fc2b-47c6-b0a0-91f0951b8709/logo-logo.png"
+  },
+  "pages/about/hero": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-about-hero-2b3e5d7f.png"
+  },
+  "pages/about/craft": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-about-craft-0e810d4a.png"
+  },
+  "products/natur": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2229525265"
+  },
+  "products/gara": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2014477102"
+  },
+  "products/intense": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1478349001"
+  },
+  "pages/home/personalization": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2247050190"
+  },
+  "pages/interiors/gallery-1": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2215117224"
+  },
+  "pages/interiors/gallery-4": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-a-005036-ig-size-552311d2.jpg"
+  },
+  "pages/interiors/gallery-3": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2255395893"
+  },
+  "pages/interiors/gallery-2": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1277552423"
+  },
+  "pages/interiors/hero": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2248697781"
+  },
+  "pages/home/hero-video": {
+    "mediaType": "video",
+    "currentUrl": "/airo-assets/uploads/pages-home-hero-video-d6dc47dc.mp4",
+    "thumbnailUrl": "https://media.gettyimages.com/id/1789579461/video/polishing-wooden-board-with-sand-paper.jpg?b=1&s=192x192&k=20&c=f010CQFYvo5UpXU6mZwf5_BVY132KPALQrqmxJxOc-c="
+  },
+  "pages/interiors/gallery-6": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-interiors-gallery-6-aa501936.jpg"
+  },
+  "pages/home/lifestyle-2": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-home-lifestyle-2-b2a71543.jpg"
+  },
+  "pages/home/lifestyle-1": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-home-lifestyle-1-552311d2.jpg"
+  },
+  "pages/contact/configurator-wood": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-contact-configurator-wood-790004a2.jpg"
+  },
+  "pages/interiors/gallery-5": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-interiors-gallery-5-9b8770e7.jpg"
+  },
+  "pages/home/upload-reference": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-home-upload-reference-d2ef3894.png"
+  },
+  "uploads/hero-borme-radionica": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-borme-radionica-0e810d4a.png"
+  },
+  "uploads/hero-borme-ivana": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-borme-ivana-2b3e5d7f.png"
+  },
+  "uploads/hero-borme-ivana-2": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-borme-ivana-2-328378d4.png"
+  },
+  "uploads/hero-dsc04466": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-dsc04466-12945e2d.jpg"
+  },
+  "uploads/hero-dsc04473": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-dsc04473-ee9e9d3b.jpg"
+  },
+  "uploads/hero-dsc04483": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-dsc04483-aef8152b.jpg"
+  },
+  "uploads/hero-pink-enterijer": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-pink-enterijer-9b8770e7.jpg"
+  },
+  "uploads/hero-a-005036-ig-size": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-a-005036-ig-size-552311d2.jpg"
+  },
+  "uploads/hero-a-005009-ig-size-mac-edit": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-a-005009-ig-size-mac-edit-aa501936.jpg"
+  },
+  "uploads/hero-veliki-4": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-veliki-4-d41bd4f5.jpg"
+  },
+  "uploads/hero-veliki-3": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-veliki-3-c982ffe2.jpg"
+  },
+  "uploads/hero-ruka-zeleno": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-ruka-zeleno-fc4fb290.jpg"
+  },
+  "uploads/hero-ruka-pink-panj-enterijer-osvetljen": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-ruka-pink-panj-enterijer-osvetljen-aff26ed9.jpg"
+  },
+  "uploads/hero-pink-2": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-pink-2-bf5cefff.jpg"
+  },
+  "uploads/hero-pink-front-2": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-pink-front-2-b0ff2d8b.jpg"
+  },
+  "uploads/hero-objava4-drvo-crop-h": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-objava4-drvo-crop-h-492f45c7.jpg"
+  },
+  "uploads/hero-objava3-post2": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-objava3-post2-e6529656.jpg"
+  },
+  "uploads/hero-dva-panja-sdenka": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-dva-panja-sdenka-f0915159.jpg"
+  },
+  "uploads/hero-dsc-0520": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-dsc-0520-790004a2.jpg"
+  },
+  "uploads/hero-delija-warm": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-delija-warm-5f86cd7f.jpg"
+  },
+  "uploads/hero-3-panja-senka": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-3-panja-senka-b2a71543.jpg"
+  },
+  "uploads/hero-borme-pink-sa-texturom": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-borme-pink-sa-texturom-6e4696c4.png"
+  },
+  "uploads/hero-logo-borme-02": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-logo-borme-02-c4bfb418.png"
+  },
+  "logo/primary": {
+    "mediaType": "logo",
+    "currentUrl": "/airo-assets/uploads/logo-primary-cbc92d20.png",
+    "lightSurfaceUrl": "/airo-assets/uploads/logo-primary-cbc92d20.png",
+    "naturalOrientation": "square"
+  },
+  "logo/vertical": {
+    "mediaType": "logo",
+    "currentUrl": "/airo-assets/uploads/logo-vertical-e12a1c8a.png",
+    "lightSurfaceUrl": "/airo-assets/uploads/logo-vertical-e12a1c8a.png",
+    "naturalOrientation": "vertical"
+  },
+  "pages/home/brand-texture": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-home-brand-texture-6e4696c4.png"
+  },
+  "pages/process/hero": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-process-hero-12945e2d.jpg"
+  },
+  "pages/process/chapter-1": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-borme-radionica-0e810d4a.png"
+  },
+  "pages/process/chapter-2": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-process-chapter-2-01fac0de.png"
+  },
+  "pages/process/chapter-3": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-process-chapter-4-492f45c7.jpg"
+  },
+  "pages/process/chapter-4": {
+    "mediaType": "video",
+    "currentUrl": "/airo-assets/uploads/pages-process-documentary-b79a2932.mp4"
+  },
+  "uploads/hero-3": {
+    "mediaType": "video",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-3-44b0a08c.mp4"
+  },
+  "uploads/hero-4-finale": {
+    "mediaType": "video",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-4-finale-d6dc47dc.mp4"
+  },
+  "uploads/hero-8": {
+    "mediaType": "video",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-8-b79a2932.mp4"
+  },
+  "pages/process/documentary": {
+    "mediaType": "video",
+    "currentUrl": "/airo-assets/uploads/pages-process-documentary-b79a2932.mp4"
+  },
+  "pages/interiors/video": {
+    "mediaType": "video",
+    "currentUrl": "/airo-assets/uploads/pages-interiors-video-44b0a08c.mp4"
+  },
+  "imported/image-1795126416562": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-process-chapter-2-aef8152b.jpg"
+  },
+  "imported/image-1795126468005": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-process-chapter-1-ee9e9d3b.jpg"
+  },
+  "imported/image-1795126479498": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-process-chapter-3-fc4fb290.jpg"
+  },
+  "generated/website-homepage-hero-video-introduction-uqzgD8": {
+    "mediaType": "generated",
+    "currentUrl": "/airo-assets/uploads/website-homepage-hero-video-introduction-p_ouIO.png"
+  },
+  "pages/process/chapter-2-2": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-dsc-0520-790004a2.jpg"
+  },
+  "pages/process/chapter-1-2": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-veliki-4-d41bd4f5.jpg"
+  },
+  "pages/home/hero-2": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-delija-warm-5f86cd7f.jpg"
+  },
+  "pages/process/chapter-3-2": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-veliki-3-c982ffe2.jpg"
+  },
+  "imported/image-1795128364654": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2283975118"
+  }
+}

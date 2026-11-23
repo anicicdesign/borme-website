@@ -1,0 +1,273 @@
+{
+  "nav": {
+    "shop": "Shop",
+    "about": "About",
+    "interiors": "Interiors",
+    "contact": "Create yours",
+    "process": "Process"
+  },
+  "header": {
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu"
+  },
+  "footer": {
+    "tagline": "Objects for considered living.",
+    "shopHeading": "Shop",
+    "shopLinks": [
+      "All Products"
+    ],
+    "studioHeading": "Studio",
+    "studioLinks": {
+      "about": "About",
+      "process": "Process",
+      "interiors": "Interiors",
+      "contact": "Create yours"
+    },
+    "newsletterHeading": "Newsletter",
+    "newsletterBody": "New arrivals and quiet dispatches from the studio.",
+    "newsletterPlaceholder": "your@email.com",
+    "subscribe": "Subscribe",
+    "thankYou": "Thank you for subscribing.",
+    "emailLabel": "Email address for newsletter",
+    "copyright": "© {{year}} Borme Studio. All rights reserved.",
+    "crafted": "Crafted with intention."
+  },
+  "home": {
+    "shopNow": "View collection",
+    "selectedWorks": "Selected works",
+    "viewProduct": "View",
+    "exploreCollection": "Explore the collection",
+    "createYours": "Create yours",
+    "createYoursDesc": "Commission a piece made entirely for your space.",
+    "valuesHeading": "What we believe in.",
+    "values": [
+      { "number": "01", "title": "Material", "body": "Fallen timber, salvaged wood. Nothing cut for us." },
+      { "number": "02", "title": "Craft", "body": "Hand-finished in our Belgrade studio, one piece at a time." },
+      { "number": "03", "title": "Colour", "body": "Natural pigments, mixed by hand. Each batch is unique." },
+      { "number": "04", "title": "Time", "body": "We do not rush. Good objects take as long as they take." }
+    ],
+    "personalization": {
+      "eyebrow": "Made for you",
+      "heading": "Every piece is yours alone.",
+      "body1": "We work with you to find the right form, colour, and finish. No two objects leave the studio the same.",
+      "body2": "Tell us what you need. We will make it.",
+      "cta": "Start a conversation"
+    },
+    "sustainability": {
+      "eyebrow": "Material honesty",
+      "heading": "Wood that has already lived.",
+      "body1": "We source only fallen or salvaged timber — trees that completed their cycle before we found them. Nothing is cut for us.",
+      "body2": "Each piece carries its own grain, its own history. That is not a flaw. That is the point.",
+      "guarantee": {
+        "label": "Our commitment",
+        "text": "Every object is built to outlast the trend that brought you here.",
+        "note": "Solid wood. Natural pigments. No veneers, no composites, no shortcuts."
+      }
+    },
+    "brandMoment": {
+      "eyebrow": "Borme Studio",
+      "headline": "Objects that carry the memory of the forest."
+    }
+  },
+  "about": {
+    "title": "About — Borme Studio",
+    "metaDescription": "Borme Studio was founded on a simple belief: the things we surround ourselves with should be worth keeping. Our story, values, and aesthetic philosophy.",
+    "shopCta": "Shop the collection",
+    "hero": {
+      "eyebrow": "Our story",
+      "heading": "Objects made to outlast the moment",
+      "subheading": "Borme Studio was founded on a simple belief: the things we surround ourselves with should be worth keeping."
+    },
+    "story": {
+      "heading": "How it began",
+      "body": [
+        "Borme Studio grew out of a frustration with the disposable — furniture that warped after a season, ceramics that chipped at the glaze, textiles that pilled before winter was over. We wanted objects that aged well, that told a story through use rather than despite it.",
+        "We started small: a linen throw sourced from a family mill in Lithuania, a ceramic vessel from a studio in the south of France. Each piece was chosen because someone had made it with care, and because we believed it deserved a longer life than the market usually allows."
+      ]
+    },
+    "values": [
+      {
+        "title": "Craft over convenience",
+        "body": "We work with makers who take their time. Production is slow by design — not as a marketing position, but because the things we love cannot be rushed."
+      },
+      {
+        "title": "Material honesty",
+        "body": "Linen is linen. Oak is oak. We don't finish surfaces to hide their nature. Grain, texture, and patina are features, not flaws."
+      },
+      {
+        "title": "Considered curation",
+        "body": "We add to the collection rarely and deliberately. Every object earns its place by being genuinely useful, genuinely beautiful, or — ideally — both."
+      }
+    ],
+    "valuesHeading": "What we believe",
+    "philosophy": {
+      "heading": "The Scandinavian thread",
+      "body": [
+        "There is a word in Swedish — lagom — that resists direct translation. It means something like 'just the right amount'. Not too much, not too little. It is the principle behind every decision we make.",
+        "We are not a Scandinavian brand in the geographic sense. But we are drawn to the same instinct: that restraint is not deprivation, that a room with fewer things can feel more generous, and that beauty is most legible when it is not competing for attention."
+      ]
+    }
+  },
+  "shop": {
+    "title": "Shop — Borme Studio",
+    "heading": "Shop",
+    "subheading": "Curated objects for the considered home"
+  },
+  "product": {
+    "backToShop": "Back to shop",
+    "title": "Product — Borme Studio"
+  },
+  "interiors": {
+    "title": "Interiors — Borme Studio",
+    "metaDescription": "See Borme Studio pieces in real interior settings. Handcrafted wood objects that bring warmth, character, and lasting beauty to any space.",
+    "eyebrow": "In context",
+    "heading": "Borme in interiors.",
+    "subheading": "Each piece is designed to live in a space — not just occupy it. Here is how our objects find their place.",
+    "galleryAlt": "Borme Studio piece in a minimal interior setting",
+    "cta": "Shop the collection",
+    "customCta": "Create your piece"
+  },
+  "contact": {
+    "title": "Create Yours — Borme Studio",
+    "metaDescription": "Commission a custom Borme Studio piece. Choose your colour, share your vision, and we will craft an object made exactly for your space.",
+    "eyebrow": "Create yours",
+    "heading": "Let's make something together.",
+    "subheading": "Tell us about your space and the colour you have in mind. We will get back to you within two business days.",
+    "configurator": {
+      "eyebrow": "Custom order",
+      "heading": "Design your piece.",
+      "subheading": "Choose your preferences and we will craft it for you.",
+      "step": "Step {{current}} of {{total}}",
+      "back": "Back",
+      "next": "Continue",
+      "steps": {
+        "size": {
+          "label": "Size",
+          "heading": "Choose a size.",
+          "options": [
+            { "id": "small", "label": "Small", "desc": "~25 cm · Side table, accent piece" },
+            { "id": "medium", "label": "Medium", "desc": "~35 cm · Coffee table height" },
+            { "id": "large", "label": "Large", "desc": "~50 cm · Statement piece" }
+          ]
+        },
+        "wood": {
+          "label": "Wood",
+          "heading": "Choose a wood type.",
+          "options": [
+            { "id": "oak", "label": "Oak", "desc": "Dense grain, warm golden tones" },
+            { "id": "walnut", "label": "Walnut", "desc": "Rich dark brown, fine texture" },
+            { "id": "ash", "label": "Ash", "desc": "Light, open grain, pale finish" },
+            { "id": "cherry", "label": "Cherry", "desc": "Reddish warmth, smooth surface" }
+          ]
+        },
+        "collection": {
+          "label": "Collection",
+          "heading": "Choose a collection.",
+          "options": [
+            { "id": "natur", "label": "Natur", "desc": "Raw finish — wood in its natural state" },
+            { "id": "intense", "label": "Intense", "desc": "Bold, saturated colour" },
+            { "id": "gara", "label": "Gara", "desc": "Refined matte tones, minimal palette" }
+          ]
+        },
+        "colour": {
+          "label": "Colour",
+          "heading": "Choose a colour.",
+          "note": "Exact shade may vary slightly by wood type.",
+          "swatches": [
+            { "id": "chalk", "label": "Chalk", "hex": "#F0EDE6" },
+            { "id": "sand", "label": "Sand", "hex": "#D4C5A9" },
+            { "id": "sage", "label": "Sage", "hex": "#8A9E8C" },
+            { "id": "slate", "label": "Slate", "hex": "#7A8A96" },
+            { "id": "charcoal", "label": "Charcoal", "hex": "#3D3D3D" },
+            { "id": "ebony", "label": "Ebony", "hex": "#1A1A1A" },
+            { "id": "terracotta", "label": "Terracotta", "hex": "#C4714A" },
+            { "id": "dusty-rose", "label": "Dusty Rose", "hex": "#C9908A" },
+            { "id": "custom", "label": "Custom colour", "hex": "" }
+          ]
+        },
+        "inquiry": {
+          "label": "Inquiry",
+          "heading": "Almost there.",
+          "summaryTitle": "Your configuration",
+          "name": "Your name",
+          "namePlaceholder": "Ana Marković",
+          "email": "Email address",
+          "emailPlaceholder": "ana@example.com",
+          "notes": "Additional notes",
+          "notesPlaceholder": "Anything else we should know — room dimensions, deadline, special requests…",
+          "customColourLabel": "Describe your custom colour",
+          "customColourPlaceholder": "e.g. Dusty sage, warm terracotta, off-white…",
+          "submit": "Send inquiry",
+          "sending": "Sending…"
+        }
+      },
+      "summary": {
+        "size": "Size",
+        "wood": "Wood",
+        "collection": "Collection",
+        "colour": "Colour"
+      },
+      "success": {
+        "heading": "Thank you.",
+        "body": "We have received your configuration and will be in touch within two business days.",
+        "cta": "Back to shop"
+      },
+      "error": "Something went wrong. Please try again."
+    },
+    "form": {
+      "name": "Your name",
+      "namePlaceholder": "Ana Marković",
+      "email": "Email address",
+      "emailPlaceholder": "ana@example.com",
+      "colour": "Colour preference",
+      "colourPlaceholder": "e.g. Dusty sage, warm white, charcoal…",
+      "message": "Tell us about your space",
+      "messagePlaceholder": "Describe the room, the mood, what you are looking for…",
+      "submit": "Send inquiry",
+      "sending": "Sending…",
+      "successHeading": "Thank you.",
+      "successBody": "We have received your inquiry and will be in touch within two business days.",
+      "errorBody": "Something went wrong. Please try again or email us directly."
+    }
+  }
+,
+  "processPage": {
+    "title": "Philosophy — Borme Studio",
+    "metaDescription": "Wood doesn't lie. The Borme Studio philosophy — on imperfection, process, and the beauty of what cannot be controlled.",
+    "heroEyebrow": "Borme Studio",
+    "heroHeading": "Wood doesn't lie.",
+    "heroAlt": "Close-up of natural wood grain and texture in the Borme workshop",
+    "philosophyEyebrow": "Philosophy",
+    "philosophyLead": "It carries stories of years, sunlight, moisture, and everything that has shaped it.",
+    "philosophyBody1": "It doesn't hide the marks of time or try to be something else. It simply is what it is. At Borme, we embrace that honesty.",
+    "philosophyBody2": "In every stump, we find something we don't want to correct, but rather understand, preserve, and build upon. Cracks, knots, irregularities, and changes in texture are not deviations from an idea of beauty. They are part of a story that began long before the wood reached our studio.",
+    "philosophyImageAlt": "Organic wood imperfections — grain, cracks, and natural texture",
+    "videoCaption": "Borme Studio — The making",
+    "workshopEyebrow": "The process",
+    "workshopHeading": "Not everything has to turn out the way we imagined.",
+    "workshopBody": "As we sand the wood, we uncover its layers, follow its grain, feel its scent, and gradually discover what lies beneath the surface. Sometimes the material takes us somewhere we never intended.",
+    "workshopImageAlt": "Workshop hands sanding natural wood — dust and texture",
+    "workshopImage2Alt": "Unfinished wood piece in the Borme studio — raw texture",
+    "crackEyebrow": "A moment we remember",
+    "crackHeading": "The wood continued to react, to change, to be itself.",
+    "crackBody1": "We remember a stump on which we tried to repair a crack with glue. The following summer, as the wood responded to changes in its environment, the glue surfaced.",
+    "crackBody2": "Sometimes we try to fix what we perceive as a flaw, only to realise that we have altered a part of its natural character. That moment reminded us that we cannot stop nature from unfolding — nor do we always need to try.",
+    "crackCoda": "We cannot stop nature. Nor do we always need to try.",
+    "crackImageAlt": "Close-up of a wood crack — natural imperfection in Borme piece",
+    "statementEyebrow": "Borme Studio",
+    "statementLine1": "We don't correct.",
+    "statementLine2": "We embrace.",
+    "statementLine3": "We build upon.",
+    "individualityEyebrow": "A celebration of individuality",
+    "individualityHeading": "No two pieces are exactly alike.",
+    "individualityBody": "Every Borme stump carries its own story. Just as no two experiences or journeys through change are the same.",
+    "gallery1Alt": "Borme Studio workshop — painted wooden stumps in natural light",
+    "gallery2Alt": "Unique wood stump with natural cracks and grain",
+    "gallery3Alt": "Colour detail on a Borme painted stump",
+    "gallery4Alt": "Natural wood texture — knots and organic pattern",
+    "gallery5Alt": "Finished Borme piece — sculptural and unique",
+    "closingHeading": "Naturally unique.",
+    "closingBody": "Borme doesn't seek to reshape nature into perfection. It embraces it, builds upon it, and highlights what makes it unique.",
+    "closingCta": "Explore the collection"
+  }
+}

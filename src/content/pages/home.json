@@ -1,0 +1,62 @@
+{
+  "hero": {
+    "tagline": "Naturally unique.\nIntentionally designed.",
+    "eyebrow": "Borme Studio"
+  },
+  "featuredLabel": "Selected works",
+  "brandMoment": {
+    "eyebrow": "Borme Studio",
+    "headline": "Objects that carry the memory of the forest."
+  },
+  "personalization": {
+    "eyebrow": "Made for you",
+    "heading": "Every piece is yours alone.",
+    "body1": "We work with you to find the right form, colour, and finish. No two objects leave the studio the same.",
+    "body2": "Tell us what you need. We will make it.",
+    "cta": "Start a conversation"
+  },
+  "sustainability": {
+    "eyebrow": "Material honesty",
+    "heading": "Wood that has already lived.",
+    "body1": "We source only fallen or salvaged timber — trees that completed their cycle before we found them. Nothing is cut for us.",
+    "body2": "Each piece carries its own grain, its own history. That is not a flaw. That is the point.",
+    "guarantee": {
+      "label": "Our commitment",
+      "text": "Every object is built to outlast the trend that brought you here.",
+      "note": "Solid wood. Natural pigments. No veneers, no composites, no shortcuts."
+    }
+  },
+  "values": [
+    {
+      "number": "01",
+      "title": "Material",
+      "body": "Fallen timber, salvaged wood. Nothing cut for us.",
+      "id": "9cqeaNKGIBUjLp-e_TYmB"
+    },
+    {
+      "number": "02",
+      "title": "Craft",
+      "body": "Hand-finished in our Belgrade studio, one piece at a time.",
+      "id": "xnYUdBtvgpWYDOUQ1FuPC"
+    },
+    {
+      "number": "03",
+      "title": "Colour",
+      "body": "Natural pigments, mixed by hand. Each batch is unique.",
+      "id": "ATyJZg0EepYdNQAUAlH_w"
+    },
+    {
+      "number": "04",
+      "title": "Time",
+      "body": "We do not rush. Good objects take as long as they take.",
+      "id": "thus4wNiYsVtj8fAi_apI"
+    }
+  ],
+  "valuesHeading": "What we believe in.",
+  "exploreCollection": "Explore the collection",
+  "createYours": "Create yours",
+  "createYoursDesc": "Commission a piece made entirely for your space.",
+  "shopNow": "View collection",
+  "selectedWorks": "Selected works",
+  "viewProduct": "View"
+}

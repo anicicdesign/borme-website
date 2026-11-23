@@ -1,0 +1,1307 @@
+{
+  "pages/home/brand-statement": {
+    "requestedSize": {
+      "width": 1600,
+      "height": 700,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2273674738",
+    "searchQuery": "Scandinavian interior detail ceramic objects natural light calm minimal",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2170063970",
+      "https://img1.wsimg.com/isteam/getty/2148977291"
+    ],
+    "userModified": false,
+    "createdAt": "2026-10-19T22:18:05.327Z",
+    "lastUpdated": "2026-10-19T22:18:05.327Z",
+    "gettyId": "2273674738",
+    "alternativeGettyIds": [
+      "2170063970",
+      "2148977291"
+    ]
+  },
+  "products/oak-tray": {
+    "requestedSize": {
+      "width": 800,
+      "height": 600,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2163359369",
+    "searchQuery": "oak wood serving tray minimal Nordic home decor natural light",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2163359474",
+      "https://img1.wsimg.com/isteam/getty/1831390028"
+    ],
+    "userModified": false,
+    "createdAt": "2026-10-19T22:18:06.543Z",
+    "lastUpdated": "2026-10-19T22:18:06.543Z",
+    "gettyId": "2163359369",
+    "alternativeGettyIds": [
+      "2163359474",
+      "1831390028"
+    ]
+  },
+  "pages/home/hero": {
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-home-hero-aff26ed9.jpg",
+    "searchQuery": "modern living room with painted wood stump table",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2195168521",
+      "https://img1.wsimg.com/isteam/getty/1990444472",
+      "https://img1.wsimg.com/isteam/getty/2200172680",
+      "https://img1.wsimg.com/isteam/getty/1351043150",
+      "https://img1.wsimg.com/isteam/getty/1357529933"
+    ],
+    "userModified": true,
+    "createdAt": "2026-10-19T22:18:08.280Z",
+    "lastUpdated": "2026-11-19T21:50:32.868Z",
+    "alternativeGettyIds": [
+      "2195168521",
+      "1990444472",
+      "2200172680",
+      "1351043150",
+      "1357529933"
+    ],
+    "uploadSources": {
+      "/airo-assets/uploads/pages-home-hero-aff26ed9.jpg": "22br41dhzs_1795124938313_file_FfDU67xj2L.jpg"
+    },
+    "uploadContentHash": "25376e580a1a935337fd6b310bc43bb8ef5bc3d52b061a59fa258fdf64646318",
+    "caption": "modern living room with painted wood stump table"
+  },
+  "products/linen-throw": {
+    "requestedSize": {
+      "width": 600,
+      "height": 800,
+      "fit": "cover"
+    },
+    "orientations": "vertical",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1351266791",
+    "searchQuery": "linen throw blanket folded neutral beige minimal flat lay",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/874609808",
+      "https://img1.wsimg.com/isteam/getty/2297807257"
+    ],
+    "userModified": false,
+    "createdAt": "2026-10-19T22:18:09.715Z",
+    "lastUpdated": "2026-10-19T22:18:09.715Z",
+    "gettyId": "1351266791",
+    "alternativeGettyIds": [
+      "874609808",
+      "2297807257"
+    ]
+  },
+  "products/woven-basket": {
+    "requestedSize": {
+      "width": 600,
+      "height": 800,
+      "fit": "cover"
+    },
+    "orientations": "vertical",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2293247414",
+    "searchQuery": "woven rattan basket minimal Scandinavian home storage natural texture",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2233387803",
+      "https://img1.wsimg.com/isteam/getty/2225728802"
+    ],
+    "userModified": false,
+    "createdAt": "2026-10-19T22:18:11.284Z",
+    "lastUpdated": "2026-10-19T22:18:11.284Z",
+    "gettyId": "2293247414",
+    "alternativeGettyIds": [
+      "2233387803",
+      "2225728802"
+    ]
+  },
+  "products/ceramic-vessel": {
+    "requestedSize": {
+      "width": 600,
+      "height": 800,
+      "fit": "cover"
+    },
+    "orientations": "vertical",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2238757670",
+    "searchQuery": "ceramic vase vessel white matte minimal Scandinavian home decor",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2256885913",
+      "https://img1.wsimg.com/isteam/getty/2273636529"
+    ],
+    "userModified": false,
+    "createdAt": "2026-10-19T22:18:12.843Z",
+    "lastUpdated": "2026-10-19T22:18:12.843Z",
+    "gettyId": "2238757670",
+    "alternativeGettyIds": [
+      "2256885913",
+      "2273636529"
+    ]
+  },
+  "logo/horizontal": {
+    "mediaType": "logo",
+    "currentUrl": "/airo-assets/uploads/logo-horizontal-c4bfb418.png",
+    "searchQuery": "",
+    "alternatives": [
+      "https://isteam.wsimg.com/genai-assistant/logoagent/customer/0d93ed04-7b62-4c56-8c78-1f42d98cb6be/session/16d5b4ae-6d09-4888-9ecc-4c26e69d45e8/horizontal-transparent-4df77869-de2c-4954-9ea8-9d69021739e5/logo-logo.png"
+    ],
+    "productMockupsMap": {
+      "https://isteam.wsimg.com/genai-assistant/logoagent/customer/0d93ed04-7b62-4c56-8c78-1f42d98cb6be/session/16d5b4ae-6d09-4888-9ecc-4c26e69d45e8/horizontal-transparent-4df77869-de2c-4954-9ea8-9d69021739e5/logo-logo.png": [
+        {
+          "type": "mug",
+          "label": "Mug",
+          "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/0d93ed04-7b62-4c56-8c78-1f42d98cb6be/session/16d5b4ae-6d09-4888-9ecc-4c26e69d45e8/horizontal-mockup-mug-4df77869-de2c-4954-9ea8-9d69021739e5/logo-logo.png"
+        },
+        {
+          "type": "card",
+          "label": "Business Card",
+          "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/0d93ed04-7b62-4c56-8c78-1f42d98cb6be/session/16d5b4ae-6d09-4888-9ecc-4c26e69d45e8/horizontal-mockup-card-4df77869-de2c-4954-9ea8-9d69021739e5/logo-logo.png"
+        },
+        {
+          "type": "tshirt",
+          "label": "T-Shirt",
+          "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/0d93ed04-7b62-4c56-8c78-1f42d98cb6be/session/16d5b4ae-6d09-4888-9ecc-4c26e69d45e8/horizontal-mockup-tshirt-4df77869-de2c-4954-9ea8-9d69021739e5/logo-logo.png"
+        },
+        {
+          "type": "box",
+          "label": "Packaging",
+          "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/0d93ed04-7b62-4c56-8c78-1f42d98cb6be/session/16d5b4ae-6d09-4888-9ecc-4c26e69d45e8/horizontal-mockup-box-4df77869-de2c-4954-9ea8-9d69021739e5/logo-logo.png"
+        }
+      ]
+    },
+    "productMockups": [
+      {
+        "type": "mug",
+        "label": "Mug",
+        "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/0d93ed04-7b62-4c56-8c78-1f42d98cb6be/session/16d5b4ae-6d09-4888-9ecc-4c26e69d45e8/horizontal-mockup-mug-4df77869-de2c-4954-9ea8-9d69021739e5/logo-logo.png"
+      },
+      {
+        "type": "card",
+        "label": "Business Card",
+        "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/0d93ed04-7b62-4c56-8c78-1f42d98cb6be/session/16d5b4ae-6d09-4888-9ecc-4c26e69d45e8/horizontal-mockup-card-4df77869-de2c-4954-9ea8-9d69021739e5/logo-logo.png"
+      },
+      {
+        "type": "tshirt",
+        "label": "T-Shirt",
+        "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/0d93ed04-7b62-4c56-8c78-1f42d98cb6be/session/16d5b4ae-6d09-4888-9ecc-4c26e69d45e8/horizontal-mockup-tshirt-4df77869-de2c-4954-9ea8-9d69021739e5/logo-logo.png"
+      },
+      {
+        "type": "box",
+        "label": "Packaging",
+        "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/0d93ed04-7b62-4c56-8c78-1f42d98cb6be/session/16d5b4ae-6d09-4888-9ecc-4c26e69d45e8/horizontal-mockup-box-4df77869-de2c-4954-9ea8-9d69021739e5/logo-logo.png"
+      }
+    ],
+    "userModified": true,
+    "createdAt": "2026-10-19T22:18:48.691Z",
+    "lastUpdated": "2026-11-19T21:57:34.150Z",
+    "surfaceMode": "light",
+    "lightSurfaceUrl": "/airo-assets/uploads/logo-horizontal-c4bfb418.png",
+    "uploadSources": {
+      "/airo-assets/uploads/logo-horizontal-c4bfb418.png": "22br41dhzs_1795125287638_file_v6qTl9mVSS.png"
+    },
+    "uploadContentHash": "7f910bd7457b5101632aec284e198c2ca3f844b5b1bc9cc5e55b67ec292b162d",
+    "naturalOrientation": "horizontal"
+  },
+  "logo/favicon": {
+    "mediaType": "logo",
+    "currentUrl": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/0d93ed04-7b62-4c56-8c78-1f42d98cb6be/session/4b444c55-7053-4c9e-86ed-1c32c601a8af/favicon-transparent-721e92bb-fc2b-47c6-b0a0-91f0951b8709/logo-logo.png",
+    "searchQuery": "favicon",
+    "alternatives": [
+      "https://isteam.wsimg.com/genai-assistant/logoagent/customer/0d93ed04-7b62-4c56-8c78-1f42d98cb6be/session/2fbebff8-ac6c-47cc-a343-a8118373402f/favicon-transparent-a76d11fc-774a-48a6-8895-bf4e10486287/logo-logo.png"
+    ],
+    "logoSourceMap": {
+      "https://isteam.wsimg.com/genai-assistant/logoagent/customer/0d93ed04-7b62-4c56-8c78-1f42d98cb6be/session/2fbebff8-ac6c-47cc-a343-a8118373402f/favicon-transparent-a76d11fc-774a-48a6-8895-bf4e10486287/logo-logo.png": {
+        "sessionId": "2fbebff8-ac6c-47cc-a343-a8118373402f",
+        "logoId": "a76d11fc-774a-48a6-8895-bf4e10486287",
+        "groupId": "874f2a42-95cd-44b2-a5fd-c07720a0c8fc"
+      },
+      "https://isteam.wsimg.com/genai-assistant/logoagent/customer/0d93ed04-7b62-4c56-8c78-1f42d98cb6be/session/4b444c55-7053-4c9e-86ed-1c32c601a8af/favicon-transparent-721e92bb-fc2b-47c6-b0a0-91f0951b8709/logo-logo.png": {
+        "sessionId": "4b444c55-7053-4c9e-86ed-1c32c601a8af",
+        "logoId": "721e92bb-fc2b-47c6-b0a0-91f0951b8709",
+        "groupId": "5753949a-1f5d-4b9e-b28f-623a933a01e9",
+        "parentUrl": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/0d93ed04-7b62-4c56-8c78-1f42d98cb6be/session/2fbebff8-ac6c-47cc-a343-a8118373402f/favicon-transparent-a76d11fc-774a-48a6-8895-bf4e10486287/logo-logo.png"
+      }
+    },
+    "logoGroupId": "5753949a-1f5d-4b9e-b28f-623a933a01e9",
+    "solidUrlMap": {
+      "https://isteam.wsimg.com/genai-assistant/logoagent/customer/0d93ed04-7b62-4c56-8c78-1f42d98cb6be/session/2fbebff8-ac6c-47cc-a343-a8118373402f/favicon-transparent-a76d11fc-774a-48a6-8895-bf4e10486287/logo-logo.png": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/0d93ed04-7b62-4c56-8c78-1f42d98cb6be/session/2fbebff8-ac6c-47cc-a343-a8118373402f/favicon-original-a76d11fc-774a-48a6-8895-bf4e10486287/logo-logo.png",
+      "https://isteam.wsimg.com/genai-assistant/logoagent/customer/0d93ed04-7b62-4c56-8c78-1f42d98cb6be/session/4b444c55-7053-4c9e-86ed-1c32c601a8af/favicon-transparent-721e92bb-fc2b-47c6-b0a0-91f0951b8709/logo-logo.png": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/0d93ed04-7b62-4c56-8c78-1f42d98cb6be/session/4b444c55-7053-4c9e-86ed-1c32c601a8af/favicon-original-721e92bb-fc2b-47c6-b0a0-91f0951b8709/logo-logo.png"
+    },
+    "userModified": false,
+    "createdAt": "2026-10-19T22:18:59.695Z",
+    "lastUpdated": "2026-11-19T21:57:45.357Z"
+  },
+  "pages/about/hero": {
+    "orientations": "horizontal",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-about-hero-2b3e5d7f.png",
+    "searchQuery": "woman kneeling with painted wooden post",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2263874073",
+      "https://img1.wsimg.com/isteam/getty/2200546835",
+      "https://img1.wsimg.com/isteam/getty/2156883919",
+      "https://img1.wsimg.com/isteam/getty/1413736146"
+    ],
+    "userModified": true,
+    "createdAt": "2026-10-20T20:13:30.724Z",
+    "lastUpdated": "2026-11-19T21:50:44.437Z",
+    "alternativeGettyIds": [
+      "2263874073",
+      "2200546835",
+      "2156883919",
+      "1413736146"
+    ],
+    "uploadSources": {
+      "/airo-assets/uploads/pages-about-hero-2b3e5d7f.png": "22br41dhzs_1795123917967_file_e5glgMLEt0.png"
+    },
+    "uploadContentHash": "e04c94b76bd55be87e53cf4cb8e22c586a164fad6664b2f187922dd58aa60934",
+    "caption": "woman kneeling with painted wooden post"
+  },
+  "pages/about/craft": {
+    "orientations": "vertical",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-about-craft-0e810d4a.png",
+    "searchQuery": "childs hands holding soil close-up",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2233778480",
+      "https://img1.wsimg.com/isteam/getty/1421592706",
+      "https://img1.wsimg.com/isteam/getty/2155834320",
+      "https://img1.wsimg.com/isteam/getty/1254446778"
+    ],
+    "userModified": true,
+    "createdAt": "2026-10-20T20:13:42.899Z",
+    "lastUpdated": "2026-11-19T21:50:47.652Z",
+    "alternativeGettyIds": [
+      "2233778480",
+      "1421592706",
+      "2155834320",
+      "1254446778"
+    ],
+    "uploadSources": {
+      "/airo-assets/uploads/pages-about-craft-0e810d4a.png": "22br41dhzs_1795123917961_file_81e5NKur3o.png"
+    },
+    "uploadContentHash": "fe10ef4a403ef20761ddf87375464e89f277b864d5082d1336be8f9d15c3ce4d",
+    "caption": "childs hands holding soil close-up"
+  },
+  "products/natur": {
+    "orientations": "vertical",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2229525265",
+    "searchQuery": "rustic natural wood log stump minimal Scandinavian interior",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1954660376",
+      "https://img1.wsimg.com/isteam/getty/1478349001",
+      "https://img1.wsimg.com/isteam/getty/2272203433"
+    ],
+    "userModified": false,
+    "createdAt": "2026-11-19T16:57:04.162Z",
+    "lastUpdated": "2026-11-19T16:57:04.162Z",
+    "gettyId": "2229525265",
+    "alternativeGettyIds": [
+      "1954660376",
+      "1478349001",
+      "2272203433"
+    ]
+  },
+  "products/gara": {
+    "orientations": "vertical",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2014477102",
+    "searchQuery": "black glossy wood stump side table minimal modern interior",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2289478412",
+      "https://img1.wsimg.com/isteam/getty/2301154174",
+      "https://img1.wsimg.com/isteam/getty/2300384396"
+    ],
+    "userModified": false,
+    "createdAt": "2026-11-19T16:57:04.747Z",
+    "lastUpdated": "2026-11-19T16:57:04.747Z",
+    "gettyId": "2014477102",
+    "alternativeGettyIds": [
+      "2289478412",
+      "2301154174",
+      "2300384396"
+    ]
+  },
+  "products/intense": {
+    "orientations": "vertical",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1478349001",
+    "searchQuery": "colorful wood stump side table bold color natural wood minimal",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2190689465",
+      "https://img1.wsimg.com/isteam/getty/1586590965",
+      "https://img1.wsimg.com/isteam/getty/2203537110"
+    ],
+    "userModified": false,
+    "createdAt": "2026-11-19T16:57:06.260Z",
+    "lastUpdated": "2026-11-19T16:57:06.260Z",
+    "gettyId": "1478349001",
+    "alternativeGettyIds": [
+      "2190689465",
+      "1586590965",
+      "2203537110"
+    ]
+  },
+  "pages/home/personalization": {
+    "orientations": "vertical",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2247050190",
+    "searchQuery": "wood stump side table colour options painted minimal interior",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2183334924",
+      "https://img1.wsimg.com/isteam/getty/2272203433",
+      "https://img1.wsimg.com/isteam/getty/2260813667",
+      "https://img1.wsimg.com/isteam/getty/945550172"
+    ],
+    "userModified": false,
+    "createdAt": "2026-11-19T17:19:13.115Z",
+    "lastUpdated": "2026-11-19T17:19:13.115Z",
+    "gettyId": "2247050190",
+    "alternativeGettyIds": [
+      "2183334924",
+      "2272203433",
+      "2260813667",
+      "945550172"
+    ]
+  },
+  "pages/interiors/gallery-1": {
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2215117224",
+    "searchQuery": "Scandinavian minimal living room natural wood side table warm light",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2215117116",
+      "https://img1.wsimg.com/isteam/getty/1419566183",
+      "https://img1.wsimg.com/isteam/getty/2254875705",
+      "https://img1.wsimg.com/isteam/getty/934473186"
+    ],
+    "userModified": false,
+    "createdAt": "2026-11-19T17:19:24.363Z",
+    "lastUpdated": "2026-11-19T17:19:24.363Z",
+    "gettyId": "2215117224",
+    "alternativeGettyIds": [
+      "2215117116",
+      "1419566183",
+      "2254875705",
+      "934473186"
+    ]
+  },
+  "pages/interiors/gallery-4": {
+    "orientations": "vertical",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-a-005036-ig-size-552311d2.jpg",
+    "searchQuery": "cozy living room with painted side table",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2283975118",
+      "https://img1.wsimg.com/isteam/getty/2257226259"
+    ],
+    "userModified": true,
+    "createdAt": "2026-11-19T17:19:25.080Z",
+    "lastUpdated": "2026-11-19T22:46:04.327Z",
+    "alternativeGettyIds": [
+      "2283975118",
+      "2257226259"
+    ],
+    "caption": "cozy living room with painted side table"
+  },
+  "pages/interiors/gallery-3": {
+    "orientations": "vertical",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2255395893",
+    "searchQuery": "Japandi interior detail ceramic object wood surface warm neutral tones",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2255395916",
+      "https://img1.wsimg.com/isteam/getty/1454243666",
+      "https://img1.wsimg.com/isteam/getty/2295680394",
+      "https://img1.wsimg.com/isteam/getty/2233619065"
+    ],
+    "userModified": false,
+    "createdAt": "2026-11-19T17:19:25.587Z",
+    "lastUpdated": "2026-11-19T17:19:25.587Z",
+    "gettyId": "2255395893",
+    "alternativeGettyIds": [
+      "2255395916",
+      "1454243666",
+      "2295680394",
+      "2233619065"
+    ]
+  },
+  "pages/interiors/gallery-2": {
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1277552423",
+    "searchQuery": "minimal Nordic bedroom interior natural wood object linen bedding",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1494376596",
+      "https://img1.wsimg.com/isteam/getty/2206022472",
+      "https://img1.wsimg.com/isteam/getty/2045383950",
+      "https://img1.wsimg.com/isteam/getty/2205842438"
+    ],
+    "userModified": false,
+    "createdAt": "2026-11-19T17:19:25.943Z",
+    "lastUpdated": "2026-11-19T17:19:25.943Z",
+    "gettyId": "1277552423",
+    "alternativeGettyIds": [
+      "1494376596",
+      "2206022472",
+      "2045383950",
+      "2205842438"
+    ]
+  },
+  "pages/interiors/hero": {
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2248697781",
+    "searchQuery": "Scandinavian minimal interior natural light wood objects warm atmosphere",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2215117224",
+      "https://img1.wsimg.com/isteam/getty/2175487321",
+      "https://img1.wsimg.com/isteam/getty/2242787922",
+      "https://img1.wsimg.com/isteam/getty/2156883919"
+    ],
+    "userModified": false,
+    "createdAt": "2026-11-19T17:19:26.324Z",
+    "lastUpdated": "2026-11-19T17:19:26.324Z",
+    "gettyId": "2248697781",
+    "alternativeGettyIds": [
+      "2215117224",
+      "2175487321",
+      "2242787922",
+      "2156883919"
+    ]
+  },
+  "pages/home/hero-video": {
+    "mediaType": "video",
+    "currentUrl": "/airo-assets/uploads/pages-home-hero-video-d6dc47dc.mp4",
+    "thumbnailUrl": "https://media.gettyimages.com/id/1789579461/video/polishing-wooden-board-with-sand-paper.jpg?b=1&s=192x192&k=20&c=f010CQFYvo5UpXU6mZwf5_BVY132KPALQrqmxJxOc-c=",
+    "searchQuery": "website homepage hero video introduction",
+    "alternatives": [
+      "https://blobby.wsimg.com/getty/videos/1789579461"
+    ],
+    "userModified": true,
+    "createdAt": "2026-11-19T21:29:16.943Z",
+    "lastUpdated": "2026-11-19T22:11:26.466Z",
+    "alternativeGettyIds": [
+      "1789579461"
+    ],
+    "uploadSources": {
+      "/airo-assets/uploads/pages-home-hero-video-d6dc47dc.mp4": "22br41dhzs_1795125957012_file_x0aHwuuWcs.mp4"
+    },
+    "uploadContentHash": "d6dc47dc04e4a7eae7a7e2bd193f2359ec0d0cd6af0ebdc4341187515f91bbfe",
+    "caption": "website homepage hero video introduction"
+  },
+  "pages/interiors/gallery-6": {
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-interiors-gallery-6-aa501936.jpg",
+    "searchQuery": "cat resting on beige armchair by window",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2190129474",
+      "https://img1.wsimg.com/isteam/getty/2209433827",
+      "https://img1.wsimg.com/isteam/getty/2288902419"
+    ],
+    "userModified": true,
+    "createdAt": "2026-11-19T21:29:17.496Z",
+    "lastUpdated": "2026-11-19T21:50:54.233Z",
+    "alternativeGettyIds": [
+      "2190129474",
+      "2209433827",
+      "2288902419"
+    ],
+    "uploadSources": {
+      "/airo-assets/uploads/pages-interiors-gallery-6-aa501936.jpg": "22br41dhzs_1795124889969_file_po36HOLM1V.jpg"
+    },
+    "uploadContentHash": "4fc3a340074a161797225d9eb912389f51099484636650bffddfffab89a4bbdf",
+    "caption": "cat resting on beige armchair by window"
+  },
+  "pages/home/lifestyle-2": {
+    "orientations": "square",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-home-lifestyle-2-b2a71543.jpg",
+    "searchQuery": "resin wood side tables colorful",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2272339475",
+      "https://img1.wsimg.com/isteam/getty/2292253888",
+      "https://img1.wsimg.com/isteam/getty/1434215337"
+    ],
+    "userModified": true,
+    "createdAt": "2026-11-19T21:29:17.514Z",
+    "lastUpdated": "2026-11-19T21:50:41.021Z",
+    "alternativeGettyIds": [
+      "2272339475",
+      "2292253888",
+      "1434215337"
+    ],
+    "uploadSources": {
+      "/airo-assets/uploads/pages-home-lifestyle-2-b2a71543.jpg": "22br41dhzs_1795124961976_file_o0CfYdpfxh.jpg"
+    },
+    "uploadContentHash": "a54e40605e6bed8b3afab993396436c083c75a3e7fac6704bcb4dd652b53c093",
+    "caption": "resin wood side tables colorful"
+  },
+  "pages/home/lifestyle-1": {
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-home-lifestyle-1-552311d2.jpg",
+    "searchQuery": "cozy living room with painted side table",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2215117212",
+      "https://img1.wsimg.com/isteam/getty/2215117224",
+      "https://img1.wsimg.com/isteam/getty/2263482642"
+    ],
+    "userModified": true,
+    "createdAt": "2026-11-19T21:29:17.528Z",
+    "lastUpdated": "2026-11-19T21:50:36.224Z",
+    "alternativeGettyIds": [
+      "2215117212",
+      "2215117224",
+      "2263482642"
+    ],
+    "uploadSources": {
+      "/airo-assets/uploads/pages-home-lifestyle-1-552311d2.jpg": "22br41dhzs_1795124889968_file_mhkSHej-H2.jpg"
+    },
+    "uploadContentHash": "adbcfde0894825313accd94a2deadc81aa707231557dbf9189c45ba5447a5bf4",
+    "caption": "cozy living room with painted side table"
+  },
+  "pages/contact/configurator-wood": {
+    "orientations": "square",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-contact-configurator-wood-790004a2.jpg",
+    "searchQuery": "painted wooden surfaces with abstract patterns",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2231182585",
+      "https://img1.wsimg.com/isteam/getty/2237980845",
+      "https://img1.wsimg.com/isteam/getty/2301445344"
+    ],
+    "userModified": true,
+    "createdAt": "2026-11-19T21:29:19.060Z",
+    "lastUpdated": "2026-11-19T21:50:58.133Z",
+    "alternativeGettyIds": [
+      "2231182585",
+      "2237980845",
+      "2301445344"
+    ],
+    "uploadSources": {
+      "/airo-assets/uploads/pages-contact-configurator-wood-790004a2.jpg": "22br41dhzs_1795124940192_file_QX5UkWL_D7.jpg"
+    },
+    "uploadContentHash": "79eb9e5d37de99f66e9e0f8600a5b7c756eaaddce16d2989520630f40a64cdd5",
+    "caption": "painted wooden surfaces with abstract patterns"
+  },
+  "pages/interiors/gallery-5": {
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-interiors-gallery-5-9b8770e7.jpg",
+    "searchQuery": "abstract mixed media artwork on white wall",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1427853024",
+      "https://img1.wsimg.com/isteam/getty/2170007045",
+      "https://img1.wsimg.com/isteam/getty/1227624049"
+    ],
+    "userModified": true,
+    "createdAt": "2026-11-19T21:29:19.069Z",
+    "lastUpdated": "2026-11-19T21:50:51.034Z",
+    "alternativeGettyIds": [
+      "1427853024",
+      "2170007045",
+      "1227624049"
+    ],
+    "uploadSources": {
+      "/airo-assets/uploads/pages-interiors-gallery-5-9b8770e7.jpg": "22br41dhzs_1795124889966_file_DDqE7Xm0l4.jpg"
+    },
+    "uploadContentHash": "7401ff2b2e3ae98322250c5634e498b04676dbb5441051797e5a2cf906b57ef3",
+    "caption": "abstract mixed media artwork on white wall"
+  },
+  "pages/home/upload-reference": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-home-upload-reference-d2ef3894.png",
+    "searchQuery": "borme studio website footer navigation",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-11-19T21:29:27.136Z",
+    "lastUpdated": "2026-11-19T21:29:27.136Z",
+    "uploadSources": {
+      "/airo-assets/uploads/pages-home-upload-reference-d2ef3894.png": "22br41dhzs_1795123498566_file_9T1y3auQOQ.png"
+    },
+    "uploadContentHash": "b3b1babe49f08e116babd111db0dd49d1dd0b46828f620ae96566ccf4bfd2664",
+    "caption": "borme studio website footer navigation"
+  },
+  "uploads/hero-borme-radionica": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-borme-radionica-0e810d4a.png",
+    "searchQuery": "childs hands holding soil close-up",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-11-19T21:31:58.658Z",
+    "lastUpdated": "2026-11-19T21:31:58.658Z",
+    "uploadSources": {
+      "/airo-assets/uploads/uploads-hero-borme-radionica-0e810d4a.png": "22br41dhzs_1795123917961_file_81e5NKur3o.png"
+    },
+    "uploadContentHash": "fe10ef4a403ef20761ddf87375464e89f277b864d5082d1336be8f9d15c3ce4d",
+    "caption": "childs hands holding soil close-up"
+  },
+  "uploads/hero-borme-ivana": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-borme-ivana-2b3e5d7f.png",
+    "searchQuery": "woman kneeling beside wooden post field",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-11-19T21:31:59.539Z",
+    "lastUpdated": "2026-11-19T21:31:59.539Z",
+    "uploadSources": {
+      "/airo-assets/uploads/uploads-hero-borme-ivana-2b3e5d7f.png": "22br41dhzs_1795123917967_file_e5glgMLEt0.png"
+    },
+    "uploadContentHash": "e04c94b76bd55be87e53cf4cb8e22c586a164fad6664b2f187922dd58aa60934",
+    "caption": "woman kneeling beside wooden post field"
+  },
+  "uploads/hero-borme-ivana-2": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-borme-ivana-2-328378d4.png",
+    "searchQuery": "woman playing drums in open field",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-11-19T21:32:00.365Z",
+    "lastUpdated": "2026-11-19T21:32:00.365Z",
+    "uploadSources": {
+      "/airo-assets/uploads/uploads-hero-borme-ivana-2-328378d4.png": "22br41dhzs_1795123917971_file_QyY5nYiKsG.png"
+    },
+    "uploadContentHash": "4c8acb43e7246fefa293e4e45b41f616d18f5674bce2d2c71bf8b10bffc9cef0",
+    "caption": "woman playing drums in open field"
+  },
+  "uploads/hero-dsc04466": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-dsc04466-12945e2d.jpg",
+    "searchQuery": "painted wooden logs on grass field",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-11-19T21:33:34.408Z",
+    "lastUpdated": "2026-11-19T21:33:34.408Z",
+    "uploadSources": {
+      "/airo-assets/uploads/uploads-hero-dsc04466-12945e2d.jpg": "22br41dhzs_1795124012143_file_h6sLdhgeJ9.JPG"
+    },
+    "uploadContentHash": "d0db26f3c35dafa77d8fcb72ee7b201f32153520f9cc3e7a75d227f9eb603a87",
+    "caption": "painted wooden logs on grass field"
+  },
+  "uploads/hero-dsc04473": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-dsc04473-ee9e9d3b.jpg",
+    "searchQuery": "painted wooden log with butterfly art",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-11-19T21:33:36.581Z",
+    "lastUpdated": "2026-11-19T21:33:36.581Z",
+    "uploadSources": {
+      "/airo-assets/uploads/uploads-hero-dsc04473-ee9e9d3b.jpg": "22br41dhzs_1795124012160_file_H2R6COVLDK.JPG"
+    },
+    "uploadContentHash": "7302617bee7758ad3481fcce1b9968b654246d8def707d625c1ab2a4e6af51c8",
+    "caption": "painted wooden log with butterfly art"
+  },
+  "uploads/hero-dsc04483": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-dsc04483-aef8152b.jpg",
+    "searchQuery": "painted wooden post barren field",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-11-19T21:33:38.566Z",
+    "lastUpdated": "2026-11-19T21:33:38.566Z",
+    "uploadSources": {
+      "/airo-assets/uploads/uploads-hero-dsc04483-aef8152b.jpg": "22br41dhzs_1795124012169_file_YpK7UKmxMM.JPG"
+    },
+    "uploadContentHash": "1581a7b1172406d70fe652f97318322e4d9479931487b13d5d9fe17f3da2d577",
+    "caption": "painted wooden post barren field"
+  },
+  "uploads/hero-pink-enterijer": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-pink-enterijer-9b8770e7.jpg",
+    "searchQuery": "abstract mixed media artwork gallery display",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-11-19T21:48:10.440Z",
+    "lastUpdated": "2026-11-19T21:48:10.440Z",
+    "uploadSources": {
+      "/airo-assets/uploads/uploads-hero-pink-enterijer-9b8770e7.jpg": "22br41dhzs_1795124889966_file_DDqE7Xm0l4.jpg"
+    },
+    "uploadContentHash": "7401ff2b2e3ae98322250c5634e498b04676dbb5441051797e5a2cf906b57ef3",
+    "caption": "abstract mixed media artwork gallery display"
+  },
+  "uploads/hero-a-005036-ig-size": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-a-005036-ig-size-552311d2.jpg",
+    "searchQuery": "cozy living room with painted side table",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-11-19T21:48:11.306Z",
+    "lastUpdated": "2026-11-19T21:48:11.306Z",
+    "uploadSources": {
+      "/airo-assets/uploads/uploads-hero-a-005036-ig-size-552311d2.jpg": "22br41dhzs_1795124889968_file_mhkSHej-H2.jpg"
+    },
+    "uploadContentHash": "adbcfde0894825313accd94a2deadc81aa707231557dbf9189c45ba5447a5bf4",
+    "caption": "cozy living room with painted side table"
+  },
+  "uploads/hero-a-005009-ig-size-mac-edit": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-a-005009-ig-size-mac-edit-aa501936.jpg",
+    "searchQuery": "cat resting on beige armchair by window",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-11-19T21:48:12.107Z",
+    "lastUpdated": "2026-11-19T21:48:12.107Z",
+    "uploadSources": {
+      "/airo-assets/uploads/uploads-hero-a-005009-ig-size-mac-edit-aa501936.jpg": "22br41dhzs_1795124889969_file_po36HOLM1V.jpg"
+    },
+    "uploadContentHash": "4fc3a340074a161797225d9eb912389f51099484636650bffddfffab89a4bbdf",
+    "caption": "cat resting on beige armchair by window"
+  },
+  "uploads/hero-veliki-4": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-veliki-4-d41bd4f5.jpg",
+    "searchQuery": "weathered wood grain texture detail",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-11-19T21:49:00.861Z",
+    "lastUpdated": "2026-11-19T21:49:00.861Z",
+    "uploadSources": {
+      "/airo-assets/uploads/uploads-hero-veliki-4-d41bd4f5.jpg": "22br41dhzs_1795124938306_file_SMcHYC7U6K.jpg"
+    },
+    "uploadContentHash": "f81faf209d3b52f76d0b119a7b74fb710335ec459a6ac73282b0cff76fa473b5",
+    "caption": "weathered wood grain texture detail"
+  },
+  "uploads/hero-veliki-3": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-veliki-3-c982ffe2.jpg",
+    "searchQuery": "tree stump cross section growth rings",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-11-19T21:49:02.043Z",
+    "lastUpdated": "2026-11-19T21:49:02.043Z",
+    "uploadSources": {
+      "/airo-assets/uploads/uploads-hero-veliki-3-c982ffe2.jpg": "22br41dhzs_1795124938309_file_2wW-9Fo_co.jpg"
+    },
+    "uploadContentHash": "f8baf76c7ed4fd0ce6394777f64accd90f365ab81bf18cfe7fe83d3fa4147256",
+    "caption": "tree stump cross section growth rings"
+  },
+  "uploads/hero-ruka-zeleno": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-ruka-zeleno-fc4fb290.jpg",
+    "searchQuery": "person painting wooden surface turquoise",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-11-19T21:49:02.735Z",
+    "lastUpdated": "2026-11-19T21:49:02.735Z",
+    "uploadSources": {
+      "/airo-assets/uploads/uploads-hero-ruka-zeleno-fc4fb290.jpg": "22br41dhzs_1795124938311_file_ciWO7t1X34.jpg"
+    },
+    "uploadContentHash": "70c8641a1386559632d5abb8662f3b171df63b0c8b3db77f9a5de1b757711514",
+    "caption": "person painting wooden surface turquoise"
+  },
+  "uploads/hero-ruka-pink-panj-enterijer-osvetljen": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-ruka-pink-panj-enterijer-osvetljen-aff26ed9.jpg",
+    "searchQuery": "modern living room with painted wood stump table",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-11-19T21:49:03.575Z",
+    "lastUpdated": "2026-11-19T21:49:03.575Z",
+    "uploadSources": {
+      "/airo-assets/uploads/uploads-hero-ruka-pink-panj-enterijer-osvetljen-aff26ed9.jpg": "22br41dhzs_1795124938313_file_FfDU67xj2L.jpg"
+    },
+    "uploadContentHash": "25376e580a1a935337fd6b310bc43bb8ef5bc3d52b061a59fa258fdf64646318",
+    "caption": "modern living room with painted wood stump table"
+  },
+  "uploads/hero-pink-2": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-pink-2-bf5cefff.jpg",
+    "searchQuery": "bright pink feather close-up detail",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-11-19T21:49:04.247Z",
+    "lastUpdated": "2026-11-19T21:49:04.247Z",
+    "uploadSources": {
+      "/airo-assets/uploads/uploads-hero-pink-2-bf5cefff.jpg": "22br41dhzs_1795124938314_file_EkHz8fch5w.jpg"
+    },
+    "uploadContentHash": "4f2ef8bdcc080cc6cad2a43592b562f170e954cbc20e93eaba1a0b73500aecd4",
+    "caption": "bright pink feather close-up detail"
+  },
+  "uploads/hero-pink-front-2": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-pink-front-2-b0ff2d8b.jpg",
+    "searchQuery": "red ombre painted wooden log sculpture",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-11-19T21:49:04.886Z",
+    "lastUpdated": "2026-11-19T21:49:04.886Z",
+    "uploadSources": {
+      "/airo-assets/uploads/uploads-hero-pink-front-2-b0ff2d8b.jpg": "22br41dhzs_1795124940187_file_snK48AMgTN.jpg"
+    },
+    "uploadContentHash": "b9d541b73ea931febbc49b9856cd9fff41a49cb5594df996ef7874dbf6782978",
+    "caption": "red ombre painted wooden log sculpture"
+  },
+  "uploads/hero-objava4-drvo-crop-h": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-objava4-drvo-crop-h-492f45c7.jpg",
+    "searchQuery": "wooden floor planks close-up detail",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-11-19T21:49:05.832Z",
+    "lastUpdated": "2026-11-19T21:49:05.832Z",
+    "uploadSources": {
+      "/airo-assets/uploads/uploads-hero-objava4-drvo-crop-h-492f45c7.jpg": "22br41dhzs_1795124940189_file_zxfKWP8U0s.jpg"
+    },
+    "uploadContentHash": "ab3a44dc4aca9283c8af602df76efdf45e8a42eea6e5faf2b211a2772fd39719",
+    "caption": "wooden floor planks close-up detail"
+  },
+  "uploads/hero-objava3-post2": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-objava3-post2-e6529656.jpg",
+    "searchQuery": "turquoise artist palette with paint brushes",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-11-19T21:49:06.656Z",
+    "lastUpdated": "2026-11-19T21:49:06.656Z",
+    "uploadSources": {
+      "/airo-assets/uploads/uploads-hero-objava3-post2-e6529656.jpg": "22br41dhzs_1795124940190_file_i8W00edy6U.jpg"
+    },
+    "uploadContentHash": "96f59ba272fd54932c7e4bd40d53dea1eecd94d1d2ee826d58cc2c0bcf26a0f3",
+    "caption": "turquoise artist palette with paint brushes"
+  },
+  "uploads/hero-dva-panja-sdenka": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-dva-panja-sdenka-f0915159.jpg",
+    "searchQuery": "wooden log stools natural and charred",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-11-19T21:49:07.519Z",
+    "lastUpdated": "2026-11-19T21:49:07.519Z",
+    "uploadSources": {
+      "/airo-assets/uploads/uploads-hero-dva-panja-sdenka-f0915159.jpg": "22br41dhzs_1795124940191_file_pYQx_QCAje.jpg"
+    },
+    "uploadContentHash": "22ae6e71f79612c3a244b1541003ceefd420e53e387bb672c9fa3222fa2f6c90",
+    "caption": "wooden log stools natural and charred"
+  },
+  "uploads/hero-dsc-0520": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-dsc-0520-790004a2.jpg",
+    "searchQuery": "painted wooden surfaces with abstract patterns",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-11-19T21:49:08.335Z",
+    "lastUpdated": "2026-11-19T21:49:08.335Z",
+    "uploadSources": {
+      "/airo-assets/uploads/uploads-hero-dsc-0520-790004a2.jpg": "22br41dhzs_1795124940192_file_QX5UkWL_D7.jpg"
+    },
+    "uploadContentHash": "79eb9e5d37de99f66e9e0f8600a5b7c756eaaddce16d2989520630f40a64cdd5",
+    "caption": "painted wooden surfaces with abstract patterns"
+  },
+  "uploads/hero-delija-warm": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-delija-warm-5f86cd7f.jpg",
+    "searchQuery": "ceramic cylinder red marbled pattern",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-11-19T21:49:22.580Z",
+    "lastUpdated": "2026-11-19T21:49:22.580Z",
+    "uploadSources": {
+      "/airo-assets/uploads/uploads-hero-delija-warm-5f86cd7f.jpg": "22br41dhzs_1795124961974_file_s0qDkih-Uy.jpg"
+    },
+    "uploadContentHash": "066d3645897833c27a2d081239c78e8477b982e834df50eede7d3dfd02806cd7",
+    "caption": "ceramic cylinder red marbled pattern"
+  },
+  "uploads/hero-3-panja-senka": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-3-panja-senka-b2a71543.jpg",
+    "searchQuery": "resin wood stools colorful modern furniture",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-11-19T21:49:23.363Z",
+    "lastUpdated": "2026-11-19T21:49:23.363Z",
+    "uploadSources": {
+      "/airo-assets/uploads/uploads-hero-3-panja-senka-b2a71543.jpg": "22br41dhzs_1795124961976_file_o0CfYdpfxh.jpg"
+    },
+    "uploadContentHash": "a54e40605e6bed8b3afab993396436c083c75a3e7fac6704bcb4dd652b53c093",
+    "caption": "resin wood stools colorful modern furniture"
+  },
+  "uploads/hero-borme-pink-sa-texturom": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-borme-pink-sa-texturom-6e4696c4.png",
+    "searchQuery": "borme studio logo coral background",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-11-19T21:53:22.280Z",
+    "lastUpdated": "2026-11-19T21:53:22.280Z",
+    "uploadSources": {
+      "/airo-assets/uploads/uploads-hero-borme-pink-sa-texturom-6e4696c4.png": "22br41dhzs_1795125201289_file__Esa-00g8d.png"
+    },
+    "uploadContentHash": "beba19b36d182ea87b1a750801f035c668bef5b090af35ef94885aa99688605e",
+    "caption": "borme studio logo coral background"
+  },
+  "uploads/hero-logo-borme-02": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-logo-borme-02-c4bfb418.png",
+    "searchQuery": "borne studio logo black text",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-11-19T21:54:47.822Z",
+    "lastUpdated": "2026-11-19T21:54:47.822Z",
+    "uploadSources": {
+      "/airo-assets/uploads/uploads-hero-logo-borme-02-c4bfb418.png": "22br41dhzs_1795125287638_file_v6qTl9mVSS.png"
+    },
+    "uploadContentHash": "7f910bd7457b5101632aec284e198c2ca3f844b5b1bc9cc5e55b67ec292b162d",
+    "caption": "borne studio logo black text"
+  },
+  "logo/primary": {
+    "lightSurfaceUrl": "/airo-assets/uploads/logo-primary-cbc92d20.png",
+    "surfaceMode": "light",
+    "currentUrl": "/airo-assets/uploads/logo-primary-cbc92d20.png",
+    "userModified": true,
+    "mediaType": "logo",
+    "searchQuery": "",
+    "alternatives": [],
+    "uploadSources": {
+      "/airo-assets/uploads/logo-primary-cbc92d20.png": "22br41dhzs_1795125287638_file_v6qTl9mVSS.png"
+    },
+    "uploadContentHash": "7f910bd7457b5101632aec284e198c2ca3f844b5b1bc9cc5e55b67ec292b162d",
+    "createdAt": "2026-11-19T21:57:34.151Z",
+    "lastUpdated": "2026-11-19T21:57:34.151Z",
+    "naturalOrientation": "square"
+  },
+  "logo/vertical": {
+    "lightSurfaceUrl": "/airo-assets/uploads/logo-vertical-e12a1c8a.png",
+    "surfaceMode": "light",
+    "currentUrl": "/airo-assets/uploads/logo-vertical-e12a1c8a.png",
+    "userModified": true,
+    "mediaType": "logo",
+    "searchQuery": "",
+    "alternatives": [],
+    "uploadSources": {
+      "/airo-assets/uploads/logo-vertical-e12a1c8a.png": "22br41dhzs_1795125287638_file_v6qTl9mVSS.png"
+    },
+    "uploadContentHash": "7f910bd7457b5101632aec284e198c2ca3f844b5b1bc9cc5e55b67ec292b162d",
+    "createdAt": "2026-11-19T21:57:34.151Z",
+    "lastUpdated": "2026-11-19T21:57:34.151Z",
+    "naturalOrientation": "vertical"
+  },
+  "pages/home/brand-texture": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-home-brand-texture-6e4696c4.png",
+    "searchQuery": "borme studio logo coral background",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-11-19T21:57:51.379Z",
+    "lastUpdated": "2026-11-19T21:57:51.379Z",
+    "uploadSources": {
+      "/airo-assets/uploads/pages-home-brand-texture-6e4696c4.png": "22br41dhzs_1795125201289_file__Esa-00g8d.png"
+    },
+    "uploadContentHash": "beba19b36d182ea87b1a750801f035c668bef5b090af35ef94885aa99688605e",
+    "caption": "borme studio logo coral background"
+  },
+  "pages/process/hero": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-process-hero-12945e2d.jpg",
+    "searchQuery": "painted wooden logs on grass field",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-11-19T22:02:10.597Z",
+    "lastUpdated": "2026-11-19T22:02:10.597Z",
+    "uploadSources": {
+      "/airo-assets/uploads/pages-process-hero-12945e2d.jpg": "22br41dhzs_1795124012143_file_h6sLdhgeJ9.JPG"
+    },
+    "uploadContentHash": "d0db26f3c35dafa77d8fcb72ee7b201f32153520f9cc3e7a75d227f9eb603a87",
+    "caption": "painted wooden logs on grass field"
+  },
+  "pages/process/chapter-1": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-borme-radionica-0e810d4a.png",
+    "searchQuery": "childs hands holding soil close-up",
+    "alternatives": [
+      "/airo-assets/uploads/pages-process-chapter-1-ee9e9d3b.jpg"
+    ],
+    "userModified": true,
+    "createdAt": "2026-11-19T22:02:15.227Z",
+    "lastUpdated": "2026-11-19T22:14:27.775Z",
+    "uploadSources": {
+      "/airo-assets/uploads/pages-process-chapter-1-ee9e9d3b.jpg": "22br41dhzs_1795124012160_file_H2R6COVLDK.JPG"
+    },
+    "uploadContentHash": "7302617bee7758ad3481fcce1b9968b654246d8def707d625c1ab2a4e6af51c8",
+    "caption": "childs hands holding soil close-up"
+  },
+  "pages/process/chapter-2": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-process-chapter-2-01fac0de.png",
+    "searchQuery": "woman kneeling beside wooden post field",
+    "alternatives": [
+      "/airo-assets/uploads/uploads-hero-borme-ivana-2b3e5d7f.png",
+      "/airo-assets/uploads/pages-process-chapter-2-aef8152b.jpg"
+    ],
+    "userModified": true,
+    "createdAt": "2026-11-19T22:02:19.723Z",
+    "lastUpdated": "2026-11-19T22:34:15.155Z",
+    "uploadSources": {
+      "/airo-assets/uploads/pages-process-chapter-2-aef8152b.jpg": "22br41dhzs_1795124012169_file_YpK7UKmxMM.JPG",
+      "/airo-assets/uploads/pages-process-chapter-2-01fac0de.png": "22br41dhzs_1795127654698_file_p44g0PFRlj.png"
+    },
+    "uploadContentHash": "1581a7b1172406d70fe652f97318322e4d9479931487b13d5d9fe17f3da2d577",
+    "caption": "woman sitting with vintage suitcase field"
+  },
+  "pages/process/chapter-3": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-process-chapter-4-492f45c7.jpg",
+    "searchQuery": "wooden floor planks close-up detail",
+    "alternatives": [
+      "/airo-assets/uploads/pages-process-chapter-3-fc4fb290.jpg"
+    ],
+    "userModified": true,
+    "createdAt": "2026-11-19T22:02:23.319Z",
+    "lastUpdated": "2026-11-19T22:14:39.004Z",
+    "uploadSources": {
+      "/airo-assets/uploads/pages-process-chapter-3-fc4fb290.jpg": "22br41dhzs_1795124938311_file_ciWO7t1X34.jpg"
+    },
+    "uploadContentHash": "70c8641a1386559632d5abb8662f3b171df63b0c8b3db77f9a5de1b757711514",
+    "caption": "wooden floor planks close-up detail"
+  },
+  "pages/process/chapter-4": {
+    "mediaType": "video",
+    "currentUrl": "/airo-assets/uploads/pages-process-documentary-b79a2932.mp4",
+    "searchQuery": "documentary filmmaker reviewing footage process",
+    "alternatives": [
+      "/airo-assets/uploads/pages-home-hero-video-d6dc47dc.mp4",
+      "/airo-assets/uploads/pages-process-chapter-4-492f45c7.jpg"
+    ],
+    "userModified": true,
+    "createdAt": "2026-11-19T22:02:26.538Z",
+    "lastUpdated": "2026-11-19T22:16:07.669Z",
+    "uploadSources": {
+      "/airo-assets/uploads/pages-process-chapter-4-492f45c7.jpg": "22br41dhzs_1795124940189_file_zxfKWP8U0s.jpg"
+    },
+    "uploadContentHash": "ab3a44dc4aca9283c8af602df76efdf45e8a42eea6e5faf2b211a2772fd39719",
+    "caption": "documentary filmmaker reviewing footage process"
+  },
+  "uploads/hero-3": {
+    "mediaType": "video",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-3-44b0a08c.mp4",
+    "searchQuery": "hero video showcasing product uploads feature",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-11-19T22:05:57.350Z",
+    "lastUpdated": "2026-11-19T22:05:57.350Z",
+    "uploadSources": {
+      "/airo-assets/uploads/uploads-hero-3-44b0a08c.mp4": "22br41dhzs_1795125956983_file_5IiC11ZvNm.mp4"
+    },
+    "uploadContentHash": "44b0a08c1351e100edb5445b3ad8812e5fd462e9f3eeb5d7a7dd02f843279edd",
+    "caption": "hero video showcasing product uploads feature"
+  },
+  "uploads/hero-4-finale": {
+    "mediaType": "video",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-4-finale-d6dc47dc.mp4",
+    "searchQuery": "heros final battle epic conclusion",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-11-19T22:05:57.911Z",
+    "lastUpdated": "2026-11-19T22:05:57.911Z",
+    "uploadSources": {
+      "/airo-assets/uploads/uploads-hero-4-finale-d6dc47dc.mp4": "22br41dhzs_1795125957012_file_x0aHwuuWcs.mp4"
+    },
+    "uploadContentHash": "d6dc47dc04e4a7eae7a7e2bd193f2359ec0d0cd6af0ebdc4341187515f91bbfe",
+    "caption": "heros final battle epic conclusion"
+  },
+  "uploads/hero-8": {
+    "mediaType": "video",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-8-b79a2932.mp4",
+    "searchQuery": "gopro hero 8 action camera footage",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-11-19T22:05:58.562Z",
+    "lastUpdated": "2026-11-19T22:05:58.562Z",
+    "uploadSources": {
+      "/airo-assets/uploads/uploads-hero-8-b79a2932.mp4": "22br41dhzs_1795125957053_file_qHGGa_vsoB.mp4"
+    },
+    "uploadContentHash": "b79a2932f37e189614ff6bea9e989b4f8ce1a4c055c5824eaca67c00a248fcac",
+    "caption": "gopro hero 8 action camera footage"
+  },
+  "pages/process/documentary": {
+    "mediaType": "video",
+    "currentUrl": "/airo-assets/uploads/pages-process-documentary-b79a2932.mp4",
+    "searchQuery": "documentary filmmaker reviewing footage process",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-11-19T22:11:22.690Z",
+    "lastUpdated": "2026-11-19T22:11:22.690Z",
+    "uploadSources": {
+      "/airo-assets/uploads/pages-process-documentary-b79a2932.mp4": "22br41dhzs_1795125957053_file_qHGGa_vsoB.mp4"
+    },
+    "uploadContentHash": "b79a2932f37e189614ff6bea9e989b4f8ce1a4c055c5824eaca67c00a248fcac",
+    "caption": "documentary filmmaker reviewing footage process"
+  },
+  "pages/interiors/video": {
+    "mediaType": "video",
+    "currentUrl": "/airo-assets/uploads/pages-interiors-video-44b0a08c.mp4",
+    "searchQuery": "interior design transformation before after",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-11-19T22:11:29.722Z",
+    "lastUpdated": "2026-11-19T22:11:29.722Z",
+    "uploadSources": {
+      "/airo-assets/uploads/pages-interiors-video-44b0a08c.mp4": "22br41dhzs_1795125956983_file_5IiC11ZvNm.mp4"
+    },
+    "uploadContentHash": "44b0a08c1351e100edb5445b3ad8812e5fd462e9f3eeb5d7a7dd02f843279edd",
+    "caption": "interior design transformation before after"
+  },
+  "imported/image-1795126416562": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-process-chapter-2-aef8152b.jpg",
+    "searchQuery": "painted wooden post barren field",
+    "alternatives": [
+      "/airo-assets/uploads/pages-process-chapter-2-aef8152b.jpg"
+    ],
+    "userModified": false,
+    "displacedFrom": "pages/process/chapter-2",
+    "createdAt": "2026-11-19T22:13:36.563Z",
+    "lastUpdated": "2026-11-19T22:13:36.563Z",
+    "caption": "painted wooden post barren field"
+  },
+  "imported/image-1795126468005": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-process-chapter-1-ee9e9d3b.jpg",
+    "searchQuery": "painted wooden log with butterfly art",
+    "alternatives": [
+      "/airo-assets/uploads/pages-process-chapter-1-ee9e9d3b.jpg"
+    ],
+    "userModified": false,
+    "displacedFrom": "pages/process/chapter-1",
+    "createdAt": "2026-11-19T22:14:28.005Z",
+    "lastUpdated": "2026-11-19T22:14:28.005Z",
+    "caption": "painted wooden log with butterfly art"
+  },
+  "imported/image-1795126479498": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-process-chapter-3-fc4fb290.jpg",
+    "searchQuery": "person painting wooden surface turquoise",
+    "alternatives": [
+      "/airo-assets/uploads/pages-process-chapter-3-fc4fb290.jpg"
+    ],
+    "userModified": false,
+    "displacedFrom": "pages/process/chapter-3",
+    "createdAt": "2026-11-19T22:14:39.498Z",
+    "lastUpdated": "2026-11-19T22:14:39.498Z",
+    "caption": "person painting wooden surface turquoise"
+  },
+  "generated/website-homepage-hero-video-introduction-uqzgD8": {
+    "mediaType": "generated",
+    "currentUrl": "/airo-assets/uploads/website-homepage-hero-video-introduction-p_ouIO.png",
+    "searchQuery": "website hero video introduction",
+    "caption": "website hero video introduction",
+    "alternatives": [],
+    "aiGeneratedUrls": [
+      "/airo-assets/uploads/website-homepage-hero-video-introduction-p_ouIO.png"
+    ],
+    "userModified": true,
+    "createdAt": "2026-11-19T22:15:42.434Z",
+    "lastUpdated": "2026-11-19T22:15:42.434Z"
+  },
+  "pages/process/chapter-2-2": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-dsc-0520-790004a2.jpg",
+    "searchQuery": "woman kneeling beside wooden post field",
+    "alternatives": [
+      "/airo-assets/uploads/uploads-hero-dsc-0520-790004a2.jpg"
+    ],
+    "userModified": true,
+    "sourceRef": "src/pages/process.tsx:330",
+    "createdAt": "2026-11-19T22:32:21.199Z",
+    "lastUpdated": "2026-11-19T22:32:21.199Z",
+    "caption": "painted wooden surfaces with abstract patterns"
+  },
+  "pages/process/chapter-1-2": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-veliki-4-d41bd4f5.jpg",
+    "searchQuery": "childs hands holding soil close-up",
+    "alternatives": [
+      "/airo-assets/uploads/uploads-hero-veliki-4-d41bd4f5.jpg"
+    ],
+    "userModified": true,
+    "sourceRef": "src/pages/process.tsx:314",
+    "createdAt": "2026-11-19T22:32:42.929Z",
+    "lastUpdated": "2026-11-19T22:32:42.929Z",
+    "caption": "weathered wood grain texture detail"
+  },
+  "pages/home/hero-2": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-delija-warm-5f86cd7f.jpg",
+    "searchQuery": "modern living room with painted wood stump table",
+    "alternatives": [
+      "/airo-assets/uploads/uploads-hero-delija-warm-5f86cd7f.jpg"
+    ],
+    "userModified": true,
+    "sourceRef": "src/pages/process.tsx:355",
+    "createdAt": "2026-11-19T22:33:18.174Z",
+    "lastUpdated": "2026-11-19T22:33:18.174Z",
+    "caption": "ceramic cylinder red marbled pattern"
+  },
+  "pages/process/chapter-3-2": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-veliki-3-c982ffe2.jpg",
+    "searchQuery": "tree stump cross section growth rings",
+    "alternatives": [
+      "/airo-assets/uploads/uploads-hero-borme-radionica-0e810d4a.png"
+    ],
+    "userModified": true,
+    "sourceRef": "src/pages/process.tsx:190",
+    "createdAt": "2026-11-19T22:34:28.446Z",
+    "lastUpdated": "2026-11-19T22:34:44.110Z",
+    "caption": "tree stump cross section growth rings"
+  },
+  "imported/image-1795128364654": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2283975118",
+    "searchQuery": "wooden chairs white cushions sunny patio",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2283975118"
+    ],
+    "userModified": false,
+    "displacedFrom": "pages/interiors/gallery-4",
+    "createdAt": "2026-11-19T22:46:04.654Z",
+    "lastUpdated": "2026-11-19T22:46:04.654Z",
+    "caption": "wooden chairs white cushions sunny patio"
+  }
+}

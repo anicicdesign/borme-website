@@ -1,0 +1,39 @@
+{
+  "overrides": {
+    "9ec4cd": {
+      "marks": {
+        "bold": false,
+        "color": null,
+        "fontSize": "1rem",
+        "italic": false
+      },
+      "target": {
+        "contentKey": null,
+        "contentKeyTemplate": null,
+        "expressionHash": "sha256:9f631a83aec815c1ae9aaa59a831a5b639308ce4e627d6ef501816336a978358",
+        "file": "src/pages/index.tsx",
+        "sourceKind": "bound-expression",
+        "tagName": "p"
+      },
+      "updatedAt": "2026-11-19T23:05:01.395Z"
+    },
+    "9ec4ce": {
+      "marks": {
+        "bold": false,
+        "color": null,
+        "fontSize": "1rem",
+        "italic": false
+      },
+      "target": {
+        "contentKey": null,
+        "contentKeyTemplate": null,
+        "expressionHash": "sha256:f0ae93e2e6651902468407016ab3dccd1f71075ec737e9e96c906fd7b34e324e",
+        "file": "src/pages/index.tsx",
+        "sourceKind": "bound-expression",
+        "tagName": "p"
+      },
+      "updatedAt": "2026-11-19T23:05:04.444Z"
+    }
+  },
+  "version": 1
+}

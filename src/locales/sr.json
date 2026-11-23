@@ -1,0 +1,273 @@
+{
+  "nav": {
+    "shop": "Prodavnica",
+    "about": "O nama",
+    "interiors": "Enterijeri",
+    "contact": "Napravi svoje",
+    "process": "Proces"
+  },
+  "header": {
+    "openMenu": "Otvori meni",
+    "closeMenu": "Zatvori meni"
+  },
+  "footer": {
+    "tagline": "Predmeti za promišljeni dom.",
+    "shopHeading": "Prodavnica",
+    "shopLinks": [
+      "Svi proizvodi"
+    ],
+    "studioHeading": "Studio",
+    "studioLinks": {
+      "about": "O nama",
+      "process": "Proces",
+      "interiors": "Enterijeri",
+      "contact": "Napravi svoje"
+    },
+    "newsletterHeading": "Bilten",
+    "newsletterBody": "Novo u ponudi i tihe vesti iz studija.",
+    "newsletterPlaceholder": "vasa@email.com",
+    "subscribe": "Pretplati se",
+    "thankYou": "Hvala na pretplati.",
+    "emailLabel": "Email adresa za bilten",
+    "copyright": "© {{year}} Borme Studio. Sva prava zadržana.",
+    "crafted": "Napravljeno s namerom."
+  },
+  "home": {
+    "shopNow": "Pogledaj kolekciju",
+    "selectedWorks": "Odabrani radovi",
+    "viewProduct": "Pogledaj",
+    "exploreCollection": "Istraži kolekciju",
+    "createYours": "Napravi svoje",
+    "createYoursDesc": "Naruči komad napravljen isključivo za tvoj prostor.",
+    "valuesHeading": "U šta verujemo.",
+    "values": [
+      { "number": "01", "title": "Materijal", "body": "Palo drvo, spašena građa. Ništa se ne seče za nas." },
+      { "number": "02", "title": "Zanat", "body": "Ručno završeno u našem beogradskom studiju, komad po komad." },
+      { "number": "03", "title": "Boja", "body": "Prirodni pigmenti, mešani ručno. Svaka serija je jedinstvena." },
+      { "number": "04", "title": "Vreme", "body": "Ne žurimo. Dobri predmeti traju onoliko koliko treba." }
+    ],
+    "personalization": {
+      "eyebrow": "Napravljeno za tebe",
+      "heading": "Svaki komad je samo tvoj.",
+      "body1": "Radimo s tobom da pronađemo pravu formu, boju i završnu obradu. Nijedan predmet ne napušta studio isti.",
+      "body2": "Reci nam šta ti treba. Mi ćemo to napraviti.",
+      "cta": "Počni razgovor"
+    },
+    "sustainability": {
+      "eyebrow": "Poštenje materijala",
+      "heading": "Drvo koje je već živelo.",
+      "body1": "Koristimo samo palo ili spašeno drvo — stabla koja su završila svoj ciklus pre nego što smo ih pronašli. Ništa se ne seče za nas.",
+      "body2": "Svaki komad nosi sopstveni šar, sopstvenu istoriju. To nije mana. To je poenta.",
+      "guarantee": {
+        "label": "Naša obaveza",
+        "text": "Svaki predmet je napravljen da nadživi trend koji te je doveo ovde.",
+        "note": "Puno drvo. Prirodni pigmenti. Bez furnira, bez kompozita, bez prečica."
+      }
+    },
+    "brandMoment": {
+      "eyebrow": "Borme Studio",
+      "headline": "Predmeti koji nose sećanje šume."
+    }
+  },
+  "about": {
+    "title": "O nama — Borme Studio",
+    "metaDescription": "Borme Studio je osnovan na jednostavnom uverenju: stvari kojima se okružujemo treba da budu vredne čuvanja. Naša priča, vrednosti i estetska filozofija.",
+    "shopCta": "Istraži kolekciju",
+    "hero": {
+      "eyebrow": "Naša priča",
+      "heading": "Predmeti napravljeni da nadžive trenutak",
+      "subheading": "Borme Studio je osnovan na jednostavnom uverenju: stvari kojima se okružujemo treba da budu vredne čuvanja."
+    },
+    "story": {
+      "heading": "Kako je počelo",
+      "body": [
+        "Borme Studio nastao je iz frustracije jednokratnim — nameštaj koji se deformisao posle sezone, keramika koja se ljuštila, tekstil koji se kuglao pre kraja zime. Hteli smo predmete koji lepo stare, koji pričaju priču kroz upotrebu, a ne uprkos njoj.",
+        "Počeli smo skromno: lanena deka iz porodičnog mlina u Litvaniji, keramička posuda iz studija na jugu Francuske. Svaki komad je odabran jer ga je neko napravio s pažnjom i jer smo verovali da zaslužuje duži život nego što tržište obično dozvoljava."
+      ]
+    },
+    "values": [
+      {
+        "title": "Zanat iznad pogodnosti",
+        "body": "Radimo sa majstorima koji ne žure. Proizvodnja je namerno spora — ne kao marketinška pozicija, već jer stvari koje volimo ne mogu biti požurene."
+      },
+      {
+        "title": "Iskrenost materijala",
+        "body": "Lan je lan. Hrast je hrast. Ne obrađujemo površine da bismo sakrili njihovu prirodu. Šara, tekstura i patina su odlike, ne mane."
+      },
+      {
+        "title": "Promišljena selekcija",
+        "body": "Kolekciju proširujemo retko i namerno. Svaki predmet zaslužuje svoje mesto time što je zaista koristan, zaista lep — ili, idealno, oboje."
+      }
+    ],
+    "valuesHeading": "U šta verujemo",
+    "philosophy": {
+      "heading": "Skandinavska nit",
+      "body": [
+        "U švedskom postoji reč — lagom — koja se ne može direktno prevesti. Znači nešto poput \"tačno pravo\". Ni previše, ni premalo. To je princip iza svake naše odluke.",
+        "Nismo skandinavski brend u geografskom smislu. Ali privlači nas isti instinkt: da suzdržanost nije oskudica, da soba s manje stvari može delovati velikodušnije i da je lepota najčitljivija kada se ne takmiči za pažnju."
+      ]
+    }
+  },
+  "shop": {
+    "title": "Prodavnica — Borme Studio",
+    "heading": "Prodavnica",
+    "subheading": "Odabrani predmeti za promišljeni dom"
+  },
+  "product": {
+    "backToShop": "Nazad u prodavnicu",
+    "title": "Proizvod — Borme Studio"
+  },
+  "interiors": {
+    "title": "Enterijeri — Borme Studio",
+    "metaDescription": "Pogledajte Borme Studio komade u stvarnim enterijerima. Ručno izrađeni drveni predmeti koji donose toplinu, karakter i trajnu lepotu svakom prostoru.",
+    "eyebrow": "U prostoru",
+    "heading": "Borme u enterijerima.",
+    "subheading": "Svaki komad je osmišljen da živi u prostoru — ne samo da ga zauzima. Ovako naši predmeti pronalaze svoje mesto.",
+    "galleryAlt": "Borme Studio komad u minimalističkom enterijeru",
+    "cta": "Istraži kolekciju",
+    "customCta": "Kreiraj svoj komad"
+  },
+  "contact": {
+    "title": "Napravi svoje — Borme Studio",
+    "metaDescription": "Naruči Borme Studio komad po meri. Izaberi boju, podeli svoju viziju i mi ćemo izraditi predmet tačno za tvoj prostor.",
+    "eyebrow": "Napravi svoje",
+    "heading": "Napravimo nešto zajedno.",
+    "subheading": "Reci nam o svom prostoru i boji koju imaš na umu. Javićemo ti se u roku od dva radna dana.",
+    "configurator": {
+      "eyebrow": "Porudžbina po meri",
+      "heading": "Dizajniraj svoj komad.",
+      "subheading": "Izaberi svoje preference i mi ćemo ga izraditi za tebe.",
+      "step": "Korak {{current}} od {{total}}",
+      "back": "Nazad",
+      "next": "Nastavi",
+      "steps": {
+        "size": {
+          "label": "Veličina",
+          "heading": "Izaberi veličinu.",
+          "options": [
+            { "id": "small", "label": "Mali", "desc": "~25 cm · Pomoćni sto, akcentni komad" },
+            { "id": "medium", "label": "Srednji", "desc": "~35 cm · Visina stoića za kafu" },
+            { "id": "large", "label": "Veliki", "desc": "~50 cm · Upečatljivi komad" }
+          ]
+        },
+        "wood": {
+          "label": "Drvo",
+          "heading": "Izaberi vrstu drveta.",
+          "options": [
+            { "id": "oak", "label": "Hrast", "desc": "Gusta šara, topli zlatni tonovi" },
+            { "id": "walnut", "label": "Orah", "desc": "Bogata tamno smeđa, fina tekstura" },
+            { "id": "ash", "label": "Jasen", "desc": "Svetlo, otvorena šara, bleda završnica" },
+            { "id": "cherry", "label": "Trešnja", "desc": "Crvenkasta toplina, glatka površina" }
+          ]
+        },
+        "collection": {
+          "label": "Kolekcija",
+          "heading": "Izaberi kolekciju.",
+          "options": [
+            { "id": "natur", "label": "Natur", "desc": "Sirova završnica — drvo u prirodnom stanju" },
+            { "id": "intense", "label": "Intense", "desc": "Smela, zasićena boja" },
+            { "id": "gara", "label": "Gara", "desc": "Prefinjeni mat tonovi, minimalna paleta" }
+          ]
+        },
+        "colour": {
+          "label": "Boja",
+          "heading": "Izaberi boju.",
+          "note": "Tačna nijansa može se neznatno razlikovati u zavisnosti od vrste drveta.",
+          "swatches": [
+            { "id": "chalk", "label": "Kreda", "hex": "#F0EDE6" },
+            { "id": "sand", "label": "Pesak", "hex": "#D4C5A9" },
+            { "id": "sage", "label": "Žalfija", "hex": "#8A9E8C" },
+            { "id": "slate", "label": "Škriljevac", "hex": "#7A8A96" },
+            { "id": "charcoal", "label": "Antracit", "hex": "#3D3D3D" },
+            { "id": "ebony", "label": "Ebanovina", "hex": "#1A1A1A" },
+            { "id": "terracotta", "label": "Terakota", "hex": "#C4714A" },
+            { "id": "dusty-rose", "label": "Prašnjava ruža", "hex": "#C9908A" },
+            { "id": "custom", "label": "Prilagođena boja", "hex": "" }
+          ]
+        },
+        "inquiry": {
+          "label": "Upit",
+          "heading": "Skoro gotovo.",
+          "summaryTitle": "Tvoja konfiguracija",
+          "name": "Tvoje ime",
+          "namePlaceholder": "Ana Marković",
+          "email": "Email adresa",
+          "emailPlaceholder": "ana@primer.com",
+          "notes": "Dodatne napomene",
+          "notesPlaceholder": "Sve ostalo što treba da znamo — dimenzije prostorije, rok, posebni zahtevi…",
+          "customColourLabel": "Opiši svoju prilagođenu boju",
+          "customColourPlaceholder": "npr. Prašnjava žalfija, topla terakota, krem bela…",
+          "submit": "Pošalji upit",
+          "sending": "Slanje…"
+        }
+      },
+      "summary": {
+        "size": "Veličina",
+        "wood": "Drvo",
+        "collection": "Kolekcija",
+        "colour": "Boja"
+      },
+      "success": {
+        "heading": "Hvala.",
+        "body": "Primili smo tvoju konfiguraciju i javićemo ti se u roku od dva radna dana.",
+        "cta": "Nazad u prodavnicu"
+      },
+      "error": "Nešto nije u redu. Pokušaj ponovo."
+    },
+    "form": {
+      "name": "Tvoje ime",
+      "namePlaceholder": "Ana Marković",
+      "email": "Email adresa",
+      "emailPlaceholder": "ana@primer.com",
+      "colour": "Preferirana boja",
+      "colourPlaceholder": "npr. Prašnjava žalfija, topla bela, antracit…",
+      "message": "Reci nam o svom prostoru",
+      "messagePlaceholder": "Opiši prostoriju, atmosferu, šta tražiš…",
+      "submit": "Pošalji upit",
+      "sending": "Slanje…",
+      "successHeading": "Hvala.",
+      "successBody": "Primili smo tvoj upit i javićemo ti se u roku od dva radna dana.",
+      "errorBody": "Nešto nije u redu. Pokušaj ponovo ili nam piši direktno."
+    }
+  }
+,
+  "processPage": {
+    "title": "Filozofija — Borme Studio",
+    "metaDescription": "Drvo ne laže. Filozofija Borme Studija — o nesavršenosti, procesu i lepoti onoga što ne možemo kontrolisati.",
+    "heroEyebrow": "Borme Studio",
+    "heroHeading": "Drvo ne laže.",
+    "heroAlt": "Krupni plan prirodnih godova i teksture drveta u Borme radionici",
+    "philosophyEyebrow": "Filozofija",
+    "philosophyLead": "Ono nosi priče o godinama, suncu, vlazi i svemu što ga je oblikovalo.",
+    "philosophyBody1": "Ne skriva tragove vremena, ne pokušava da bude nešto drugo. Jednostavno jeste ono što jeste. Borme tu iskrenost prigrli.",
+    "philosophyBody2": "U svakom panju pronalazimo nešto što ne želimo da ispravimo, već da razumemo, sačuvamo i nadogradimo. Pukotine, čvorovi, nepravilnosti i promene u teksturi nisu odstupanja od ideje o lepom. Oni su deo priče koja je već započeta mnogo pre nego što je drvo stiglo u naš studio.",
+    "philosophyImageAlt": "Organske nepravilnosti drveta — godovi, pukotine i prirodna tekstura",
+    "videoCaption": "Borme Studio — Nastajanje",
+    "workshopEyebrow": "Proces",
+    "workshopHeading": "Ne mora sve da bude onako kako smo zamislili.",
+    "workshopBody": "Dok brusimo drvo, otkrivamo njegove slojeve, pratimo teksturu, osećamo njegov miris i polako upoznajemo ono što se nalazi ispod površine. Nekada nas materijal odvede u pravcu koji nismo planirali.",
+    "workshopImageAlt": "Ruke u radionici bruse prirodno drvo — prašina i tekstura",
+    "workshopImage2Alt": "Nedovršen komad drveta u Borme studiju — sirova tekstura",
+    "crackEyebrow": "Trenutak koji pamtimo",
+    "crackHeading": "Drvo je nastavilo da reaguje, da se menja, da bude svoje.",
+    "crackBody1": "Sećamo se panja na kojem smo pokušali da popravimo pukotinu lepkom. Narednog leta, pod uticajem prirodnih promena, lepak je izbio na površinu.",
+    "crackBody2": "Nekada pokušamo da promenimo nešto, da popravimo ono što smatramo manom, pa shvatimo da smo upravo time izgubili deo njegove prirodnosti. Taj trenutak nas je podsetio da ne možemo zaustaviti prirodu, niti je uvek potrebno pokušavati.",
+    "crackCoda": "Ne možemo zaustaviti prirodu. Niti je uvek potrebno pokušavati.",
+    "crackImageAlt": "Krupni plan pukotine u drvetu — prirodna nesavršenost Borme komada",
+    "statementEyebrow": "Borme Studio",
+    "statementLine1": "Ne ispravljamo.",
+    "statementLine2": "Prihvatamo.",
+    "statementLine3": "Nadograđujemo.",
+    "individualityEyebrow": "Posveta jedinstvenosti",
+    "individualityHeading": "Ne postoje dva potpuno ista komada.",
+    "individualityBody": "Svaki Borme panj nosi svoju priču. Kao što ne postoje dva ista iskustva, niti dve iste putanje kroz promenu.",
+    "gallery1Alt": "Borme Studio radionica — obojeni drveni panjevi u prirodnom svetlu",
+    "gallery2Alt": "Jedinstven drveni panj sa prirodnim pukotinama i godovima",
+    "gallery3Alt": "Detalj boje na Borme obojenom panju",
+    "gallery4Alt": "Prirodna tekstura drveta — čvorovi i organski uzorak",
+    "gallery5Alt": "Gotov Borme komad — skulpturalan i jedinstven",
+    "closingHeading": "Prirodno jedinstveno.",
+    "closingBody": "Borme ne pokušava da prirodu preoblikuje u savršenstvo. Prigrli je, nadogradi i istakne ono što je čini jedinstvenom.",
+    "closingCta": "Istraži kolekciju"
+  }
+}
